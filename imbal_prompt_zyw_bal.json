@@ -1,0 +1,977 @@
+{
+  "source_data_path": "ABT Data_human_cleaned.csv",
+  "target_col": "booking_likelihood",
+  "treatment_col": "group",
+  "n_synthetic_rows": 1000,
+  "profile": {
+    "n_rows": 51,
+    "columns": [
+      "gender",
+      "age",
+      "race",
+      "student_status",
+      "annual_income",
+      "booking_frequency",
+      "price_sensitivity",
+      "attention_to_add_fees",
+      "price_expectation",
+      "would_book",
+      "booking_likelihood",
+      "compare_expectation",
+      "expensiveness",
+      "fairness",
+      "transparency",
+      "clarity",
+      "trust_level",
+      "would_continue",
+      "memory_check",
+      "group"
+    ],
+    "id_col": null,
+    "target_col": "booking_likelihood",
+    "treatment_col": "group",
+    "rebalance_mode": "preserve",
+    "schema": {
+      "categorical_cols": [
+        "age",
+        "race",
+        "annual_income",
+        "booking_frequency",
+        "price_sensitivity",
+        "attention_to_add_fees",
+        "price_expectation",
+        "booking_likelihood",
+        "compare_expectation",
+        "expensiveness",
+        "fairness",
+        "transparency",
+        "clarity",
+        "trust_level",
+        "would_continue",
+        "memory_check"
+      ],
+      "binary_cols": [
+        "gender",
+        "student_status",
+        "would_book",
+        "group"
+      ],
+      "numeric_cols": [],
+      "feature_cols": [
+        "gender",
+        "age",
+        "race",
+        "student_status",
+        "annual_income",
+        "booking_frequency",
+        "price_sensitivity",
+        "attention_to_add_fees",
+        "price_expectation",
+        "would_book",
+        "booking_likelihood",
+        "compare_expectation",
+        "expensiveness",
+        "fairness",
+        "transparency",
+        "clarity",
+        "trust_level",
+        "would_continue",
+        "memory_check",
+        "group"
+      ]
+    },
+    "uniques": {
+      "age": [
+        "18-24 years old",
+        "25-34 years old",
+        "35-44 years old",
+        "45-54 years old",
+        "55-64 years old"
+      ],
+      "race": [
+        "Asian",
+        "Black or African American",
+        "Hispanic or Latino",
+        "Other",
+        "White or Caucasian"
+      ],
+      "annual_income": [
+        "$25,000 – $50,000",
+        "$50,000 – $100,000",
+        "Less than $25,000",
+        "More than $100,000",
+        "Prefer not to say"
+      ],
+      "booking_frequency": [
+        "2–3 times per year",
+        "4–6 times per year",
+        "More than 6 times per year",
+        "Never",
+        "Once a year or less"
+      ],
+      "price_sensitivity": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "attention_to_add_fees": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "price_expectation": [
+        "$100 – $130",
+        "$130 – $160",
+        "$160 – $200",
+        "Less than $100",
+        "More than $200"
+      ],
+      "booking_likelihood": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "compare_expectation": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expensiveness": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "fairness": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "transparency": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "clarity": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "trust_level": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "would_continue": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "memory_check": [
+        "dontknow",
+        "partitioned",
+        "total"
+      ],
+      "gender": [
+        "Female",
+        "Male"
+      ],
+      "student_status": [
+        "Full-time student",
+        "Not a student"
+      ],
+      "would_book": [
+        0,
+        1
+      ],
+      "group": [
+        "control",
+        "treatment"
+      ]
+    },
+    "marginals": {
+      "age": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "18-24 years old",
+          "25-34 years old",
+          "35-44 years old",
+          "45-54 years old",
+          "55-64 years old"
+        ],
+        "counts": {
+          "18-24 years old": 33,
+          "25-34 years old": 15,
+          "35-44 years old": 1,
+          "45-54 years old": 1,
+          "55-64 years old": 1
+        },
+        "proportions": {
+          "18-24 years old": 0.6471,
+          "25-34 years old": 0.2941,
+          "35-44 years old": 0.0196,
+          "45-54 years old": 0.0196,
+          "55-64 years old": 0.0196
+        }
+      },
+      "race": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "Asian",
+          "White or Caucasian",
+          "Black or African American",
+          "Other",
+          "Hispanic or Latino"
+        ],
+        "counts": {
+          "Asian": 46,
+          "White or Caucasian": 2,
+          "Black or African American": 1,
+          "Other": 1,
+          "Hispanic or Latino": 1
+        },
+        "proportions": {
+          "Asian": 0.902,
+          "White or Caucasian": 0.0392,
+          "Black or African American": 0.0196,
+          "Other": 0.0196,
+          "Hispanic or Latino": 0.0196
+        }
+      },
+      "annual_income": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "Less than $25,000",
+          "Prefer not to say",
+          "$50,000 – $100,000",
+          "More than $100,000",
+          "$25,000 – $50,000"
+        ],
+        "counts": {
+          "Less than $25,000": 31,
+          "Prefer not to say": 9,
+          "$50,000 – $100,000": 5,
+          "More than $100,000": 4,
+          "$25,000 – $50,000": 2
+        },
+        "proportions": {
+          "Less than $25,000": 0.6078,
+          "Prefer not to say": 0.1765,
+          "$50,000 – $100,000": 0.098,
+          "More than $100,000": 0.0784,
+          "$25,000 – $50,000": 0.0392
+        }
+      },
+      "booking_frequency": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "2–3 times per year",
+          "More than 6 times per year",
+          "4–6 times per year",
+          "Once a year or less",
+          "Never"
+        ],
+        "counts": {
+          "2–3 times per year": 18,
+          "More than 6 times per year": 13,
+          "4–6 times per year": 11,
+          "Once a year or less": 7,
+          "Never": 2
+        },
+        "proportions": {
+          "2–3 times per year": 0.3529,
+          "More than 6 times per year": 0.2549,
+          "4–6 times per year": 0.2157,
+          "Once a year or less": 0.1373,
+          "Never": 0.0392
+        }
+      },
+      "price_sensitivity": {
+        "n_unique_non_null": 4,
+        "unique_values": [
+          "4",
+          "5",
+          "3",
+          "2"
+        ],
+        "counts": {
+          "4": 25,
+          "5": 13,
+          "3": 11,
+          "2": 2
+        },
+        "proportions": {
+          "4": 0.4902,
+          "5": 0.2549,
+          "3": 0.2157,
+          "2": 0.0392
+        }
+      },
+      "attention_to_add_fees": {
+        "n_unique_non_null": 4,
+        "unique_values": [
+          "4",
+          "3",
+          "2",
+          "5"
+        ],
+        "counts": {
+          "4": 15,
+          "3": 14,
+          "2": 11,
+          "5": 11
+        },
+        "proportions": {
+          "4": 0.2941,
+          "3": 0.2745,
+          "2": 0.2157,
+          "5": 0.2157
+        }
+      },
+      "price_expectation": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "$100 – $130",
+          "$130 – $160",
+          "$160 – $200",
+          "Less than $100",
+          "More than $200"
+        ],
+        "counts": {
+          "$100 – $130": 21,
+          "$130 – $160": 16,
+          "$160 – $200": 7,
+          "Less than $100": 5,
+          "More than $200": 2
+        },
+        "proportions": {
+          "$100 – $130": 0.4118,
+          "$130 – $160": 0.3137,
+          "$160 – $200": 0.1373,
+          "Less than $100": 0.098,
+          "More than $200": 0.0392
+        }
+      },
+      "booking_likelihood": {
+        "n_unique_non_null": 4,
+        "unique_values": [
+          "3",
+          "2",
+          "4",
+          "1"
+        ],
+        "counts": {
+          "3": 25,
+          "2": 12,
+          "4": 10,
+          "1": 4
+        },
+        "proportions": {
+          "3": 0.4902,
+          "2": 0.2353,
+          "4": 0.1961,
+          "1": 0.0784
+        }
+      },
+      "compare_expectation": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "4",
+          "3",
+          "2",
+          "5",
+          "1"
+        ],
+        "counts": {
+          "4": 20,
+          "3": 17,
+          "2": 9,
+          "5": 3,
+          "1": 2
+        },
+        "proportions": {
+          "4": 0.3922,
+          "3": 0.3333,
+          "2": 0.1765,
+          "5": 0.0588,
+          "1": 0.0392
+        }
+      },
+      "expensiveness": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "3",
+          "4",
+          "2",
+          "5",
+          "1"
+        ],
+        "counts": {
+          "3": 24,
+          "4": 18,
+          "2": 5,
+          "5": 3,
+          "1": 1
+        },
+        "proportions": {
+          "3": 0.4706,
+          "4": 0.3529,
+          "2": 0.098,
+          "5": 0.0588,
+          "1": 0.0196
+        }
+      },
+      "fairness": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "3",
+          "4",
+          "2",
+          "1",
+          "5"
+        ],
+        "counts": {
+          "3": 29,
+          "4": 12,
+          "2": 7,
+          "1": 2,
+          "5": 1
+        },
+        "proportions": {
+          "3": 0.5686,
+          "4": 0.2353,
+          "2": 0.1373,
+          "1": 0.0392,
+          "5": 0.0196
+        }
+      },
+      "transparency": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "3",
+          "2",
+          "4",
+          "5",
+          "1"
+        ],
+        "counts": {
+          "3": 20,
+          "2": 15,
+          "4": 8,
+          "5": 4,
+          "1": 4
+        },
+        "proportions": {
+          "3": 0.3922,
+          "2": 0.2941,
+          "4": 0.1569,
+          "5": 0.0784,
+          "1": 0.0784
+        }
+      },
+      "clarity": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "4",
+          "3",
+          "2",
+          "5",
+          "1"
+        ],
+        "counts": {
+          "4": 17,
+          "3": 15,
+          "2": 12,
+          "5": 4,
+          "1": 3
+        },
+        "proportions": {
+          "4": 0.3333,
+          "3": 0.2941,
+          "2": 0.2353,
+          "5": 0.0784,
+          "1": 0.0588
+        }
+      },
+      "trust_level": {
+        "n_unique_non_null": 5,
+        "unique_values": [
+          "3",
+          "4",
+          "2",
+          "1",
+          "5"
+        ],
+        "counts": {
+          "3": 24,
+          "4": 11,
+          "2": 10,
+          "1": 4,
+          "5": 2
+        },
+        "proportions": {
+          "3": 0.4706,
+          "4": 0.2157,
+          "2": 0.1961,
+          "1": 0.0784,
+          "5": 0.0392
+        }
+      },
+      "would_continue": {
+        "n_unique_non_null": 4,
+        "unique_values": [
+          "3",
+          "4",
+          "2",
+          "1"
+        ],
+        "counts": {
+          "3": 22,
+          "4": 17,
+          "2": 9,
+          "1": 3
+        },
+        "proportions": {
+          "3": 0.4314,
+          "4": 0.3333,
+          "2": 0.1765,
+          "1": 0.0588
+        }
+      },
+      "memory_check": {
+        "n_unique_non_null": 3,
+        "unique_values": [
+          "partitioned",
+          "total",
+          "dontknow"
+        ],
+        "counts": {
+          "partitioned": 23,
+          "total": 20,
+          "dontknow": 8
+        },
+        "proportions": {
+          "partitioned": 0.451,
+          "total": 0.3922,
+          "dontknow": 0.1569
+        }
+      },
+      "gender": {
+        "n_unique_non_null": 2,
+        "unique_values": [
+          "Female",
+          "Male"
+        ],
+        "counts": {
+          "Female": 31,
+          "Male": 20
+        },
+        "proportions": {
+          "Female": 0.6078,
+          "Male": 0.3922
+        }
+      },
+      "student_status": {
+        "n_unique_non_null": 2,
+        "unique_values": [
+          "Full-time student",
+          "Not a student"
+        ],
+        "counts": {
+          "Full-time student": 48,
+          "Not a student": 3
+        },
+        "proportions": {
+          "Full-time student": 0.9412,
+          "Not a student": 0.0588
+        }
+      },
+      "would_book": {
+        "n_unique_non_null": 2,
+        "unique_values": [
+          "1",
+          "0"
+        ],
+        "counts": {
+          "1": 26,
+          "0": 25
+        },
+        "proportions": {
+          "1": 0.5098,
+          "0": 0.4902
+        }
+      },
+      "group": {
+        "n_unique_non_null": 2,
+        "unique_values": [
+          "control",
+          "treatment"
+        ],
+        "counts": {
+          "control": 26,
+          "treatment": 25
+        },
+        "proportions": {
+          "control": 0.5098,
+          "treatment": 0.4902
+        }
+      }
+    },
+    "conditional_target_rates": {
+      "age": {
+        "18-24 years old": 2.8788,
+        "25-34 years old": 2.5333,
+        "35-44 years old": 4.0,
+        "45-54 years old": 4.0,
+        "55-64 years old": 2.0
+      },
+      "race": {
+        "Asian": 2.8043,
+        "Black or African American": 4.0,
+        "Hispanic or Latino": 2.0,
+        "Other": 3.0,
+        "White or Caucasian": 2.5
+      },
+      "annual_income": {
+        "$25,000 – $50,000": 2.5,
+        "$50,000 – $100,000": 2.6,
+        "Less than $25,000": 2.9355,
+        "More than $100,000": 2.75,
+        "Prefer not to say": 2.5556
+      },
+      "booking_frequency": {
+        "2–3 times per year": 3.0,
+        "4–6 times per year": 2.5455,
+        "More than 6 times per year": 2.9231,
+        "Never": 1.5,
+        "Once a year or less": 2.8571
+      },
+      "price_sensitivity": {
+        "2": 3.5,
+        "3": 2.8182,
+        "4": 2.84,
+        "5": 2.6154
+      },
+      "attention_to_add_fees": {
+        "2": 3.0909,
+        "3": 2.5714,
+        "4": 3.1333,
+        "5": 2.3636
+      },
+      "price_expectation": {
+        "$100 – $130": 2.8571,
+        "$130 – $160": 3.0625,
+        "$160 – $200": 2.7143,
+        "Less than $100": 1.8,
+        "More than $200": 3.0
+      },
+      "gender": {
+        "Female": 2.6774,
+        "Male": 3.0
+      },
+      "student_status": {
+        "Full-time student": 2.8333,
+        "Not a student": 2.3333
+      },
+      "group": {
+        "control": 2.7692,
+        "treatment": 2.84
+      }
+    },
+    "correlations": {},
+    "logical_notes": [
+      "gender should only use its observed binary values",
+      "student_status should only use its observed binary values",
+      "would_book should only use its observed binary values",
+      "group should only use its observed binary values",
+      "age should only use observed category labels",
+      "race should only use observed category labels",
+      "annual_income should only use observed category labels",
+      "booking_frequency should only use observed category labels",
+      "price_sensitivity should only use observed category labels",
+      "attention_to_add_fees should only use observed category labels",
+      "Preserve the observed distribution across group",
+      "Preserve the relationship between group and booking_likelihood"
+    ],
+    "detected_imbalances": {
+      "group_size": {
+        "group_col": "group",
+        "counts": {
+          "control": 26,
+          "treatment": 25
+        },
+        "shares": {
+          "control": 0.5098,
+          "treatment": 0.4902
+        },
+        "max_share_diff": 0.0196,
+        "imbalance_ratio": 1.04,
+        "status": "balanced"
+      },
+      "covariates": {
+        "age": {
+          "column": "age",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "18-24 years old": 0.6923,
+              "25-34 years old": 0.2308,
+              "35-44 years old": 0.0,
+              "45-54 years old": 0.0385,
+              "55-64 years old": 0.0385
+            },
+            "treatment": {
+              "18-24 years old": 0.6,
+              "25-34 years old": 0.36,
+              "35-44 years old": 0.04,
+              "45-54 years old": 0.0,
+              "55-64 years old": 0.0
+            }
+          },
+          "share_gap_by_category": {
+            "18-24 years old": 0.0923,
+            "25-34 years old": 0.1292,
+            "35-44 years old": 0.04,
+            "45-54 years old": 0.0385,
+            "55-64 years old": 0.0385
+          },
+          "max_category_share_gap": 0.1292,
+          "status": "balanced"
+        },
+        "race": {
+          "column": "race",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "Asian": 0.8846,
+              "Black or African American": 0.0385,
+              "Hispanic or Latino": 0.0,
+              "Other": 0.0,
+              "White or Caucasian": 0.0769
+            },
+            "treatment": {
+              "Asian": 0.92,
+              "Black or African American": 0.0,
+              "Hispanic or Latino": 0.04,
+              "Other": 0.04,
+              "White or Caucasian": 0.0
+            }
+          },
+          "share_gap_by_category": {
+            "Asian": 0.0354,
+            "Black or African American": 0.0385,
+            "Hispanic or Latino": 0.04,
+            "Other": 0.04,
+            "White or Caucasian": 0.0769
+          },
+          "max_category_share_gap": 0.0769,
+          "status": "balanced"
+        },
+        "annual_income": {
+          "column": "annual_income",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "$25,000 – $50,000": 0.0385,
+              "$50,000 – $100,000": 0.1154,
+              "Less than $25,000": 0.5385,
+              "More than $100,000": 0.1154,
+              "Prefer not to say": 0.1923
+            },
+            "treatment": {
+              "$25,000 – $50,000": 0.04,
+              "$50,000 – $100,000": 0.08,
+              "Less than $25,000": 0.68,
+              "More than $100,000": 0.04,
+              "Prefer not to say": 0.16
+            }
+          },
+          "share_gap_by_category": {
+            "$25,000 – $50,000": 0.0015,
+            "$50,000 – $100,000": 0.0354,
+            "Less than $25,000": 0.1415,
+            "More than $100,000": 0.0754,
+            "Prefer not to say": 0.0323
+          },
+          "max_category_share_gap": 0.1415,
+          "status": "balanced"
+        },
+        "booking_frequency": {
+          "column": "booking_frequency",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "2–3 times per year": 0.3846,
+              "4–6 times per year": 0.2308,
+              "More than 6 times per year": 0.2692,
+              "Never": 0.0,
+              "Once a year or less": 0.1154
+            },
+            "treatment": {
+              "2–3 times per year": 0.32,
+              "4–6 times per year": 0.2,
+              "More than 6 times per year": 0.24,
+              "Never": 0.08,
+              "Once a year or less": 0.16
+            }
+          },
+          "share_gap_by_category": {
+            "2–3 times per year": 0.0646,
+            "4–6 times per year": 0.0308,
+            "More than 6 times per year": 0.0292,
+            "Never": 0.08,
+            "Once a year or less": 0.0446
+          },
+          "max_category_share_gap": 0.08,
+          "status": "balanced"
+        },
+        "price_sensitivity": {
+          "column": "price_sensitivity",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "2": 0.0385,
+              "3": 0.1923,
+              "4": 0.5,
+              "5": 0.2692
+            },
+            "treatment": {
+              "2": 0.04,
+              "3": 0.24,
+              "4": 0.48,
+              "5": 0.24
+            }
+          },
+          "share_gap_by_category": {
+            "2": 0.0015,
+            "3": 0.0477,
+            "4": 0.02,
+            "5": 0.0292
+          },
+          "max_category_share_gap": 0.0477,
+          "status": "balanced"
+        },
+        "attention_to_add_fees": {
+          "column": "attention_to_add_fees",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "2": 0.2308,
+              "3": 0.2308,
+              "4": 0.3846,
+              "5": 0.1538
+            },
+            "treatment": {
+              "2": 0.2,
+              "3": 0.32,
+              "4": 0.2,
+              "5": 0.28
+            }
+          },
+          "share_gap_by_category": {
+            "2": 0.0308,
+            "3": 0.0892,
+            "4": 0.1846,
+            "5": 0.1262
+          },
+          "max_category_share_gap": 0.1846,
+          "status": "imbalanced"
+        },
+        "price_expectation": {
+          "column": "price_expectation",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "$100 – $130": 0.4615,
+              "$130 – $160": 0.3462,
+              "$160 – $200": 0.1154,
+              "Less than $100": 0.0769,
+              "More than $200": 0.0
+            },
+            "treatment": {
+              "$100 – $130": 0.36,
+              "$130 – $160": 0.28,
+              "$160 – $200": 0.16,
+              "Less than $100": 0.12,
+              "More than $200": 0.08
+            }
+          },
+          "share_gap_by_category": {
+            "$100 – $130": 0.1015,
+            "$130 – $160": 0.0662,
+            "$160 – $200": 0.0446,
+            "Less than $100": 0.0431,
+            "More than $200": 0.08
+          },
+          "max_category_share_gap": 0.1015,
+          "status": "balanced"
+        },
+        "gender": {
+          "column": "gender",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "Female": 0.7308,
+              "Male": 0.2692
+            },
+            "treatment": {
+              "Female": 0.48,
+              "Male": 0.52
+            }
+          },
+          "share_gap_by_category": {
+            "Female": 0.2508,
+            "Male": 0.2508
+          },
+          "max_category_share_gap": 0.2508,
+          "status": "imbalanced"
+        },
+        "student_status": {
+          "column": "student_status",
+          "group_col": "group",
+          "shares_within_group": {
+            "control": {
+              "Full-time student": 0.9615,
+              "Not a student": 0.0385
+            },
+            "treatment": {
+              "Full-time student": 0.92,
+              "Not a student": 0.08
+            }
+          },
+          "share_gap_by_category": {
+            "Full-time student": 0.0415,
+            "Not a student": 0.0415
+          },
+          "max_category_share_gap": 0.0415,
+          "status": "balanced"
+        }
+      }
+    },
+    "rebalancing_targets": {},
+    "treatment_effect_summary": {
+      "control": 2.7692,
+      "treatment": 2.84
+    },
+    "group_target_rates": {
+      "control": 2.7692,
+      "treatment": 2.84
+    }
+  },
+  "prompt": "You are generating synthetic tabular data.\n\nGoal:\nGenerate 1000 NEW rows that statistically resemble the original dataset without copying existing rows.\n\nDataset columns:\n['gender', 'age', 'race', 'student_status', 'annual_income', 'booking_frequency', 'price_sensitivity', 'attention_to_add_fees', 'price_expectation', 'would_book', 'booking_likelihood', 'compare_expectation', 'expensiveness', 'fairness', 'transparency', 'clarity', 'trust_level', 'would_continue', 'memory_check', 'group']\n\n\n\nSchema:\n{\n  \"categorical_cols\": [\n    \"age\",\n    \"race\",\n    \"annual_income\",\n    \"booking_frequency\",\n    \"price_sensitivity\",\n    \"attention_to_add_fees\",\n    \"price_expectation\",\n    \"booking_likelihood\",\n    \"compare_expectation\",\n    \"expensiveness\",\n    \"fairness\",\n    \"transparency\",\n    \"clarity\",\n    \"trust_level\",\n    \"would_continue\",\n    \"memory_check\"\n  ],\n  \"binary_cols\": [\n    \"gender\",\n    \"student_status\",\n    \"would_book\",\n    \"group\"\n  ],\n  \"numeric_cols\": [],\n  \"feature_cols\": [\n    \"gender\",\n    \"age\",\n    \"race\",\n    \"student_status\",\n    \"annual_income\",\n    \"booking_frequency\",\n    \"price_sensitivity\",\n    \"attention_to_add_fees\",\n    \"price_expectation\",\n    \"would_book\",\n    \"booking_likelihood\",\n    \"compare_expectation\",\n    \"expensiveness\",\n    \"fairness\",\n    \"transparency\",\n    \"clarity\",\n    \"trust_level\",\n    \"would_continue\",\n    \"memory_check\",\n    \"group\"\n  ]\n}\n\nAllowed unique values for low-cardinality discrete columns:\n{\n  \"age\": [\n    \"18-24 years old\",\n    \"25-34 years old\",\n    \"35-44 years old\",\n    \"45-54 years old\",\n    \"55-64 years old\"\n  ],\n  \"race\": [\n    \"Asian\",\n    \"Black or African American\",\n    \"Hispanic or Latino\",\n    \"Other\",\n    \"White or Caucasian\"\n  ],\n  \"annual_income\": [\n    \"$25,000 \\u2013 $50,000\",\n    \"$50,000 \\u2013 $100,000\",\n    \"Less than $25,000\",\n    \"More than $100,000\",\n    \"Prefer not to say\"\n  ],\n  \"booking_frequency\": [\n    \"2\\u20133 times per year\",\n    \"4\\u20136 times per year\",\n    \"More than 6 times per year\",\n    \"Never\",\n    \"Once a year or less\"\n  ],\n  \"price_sensitivity\": [\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"attention_to_add_fees\": [\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"price_expectation\": [\n    \"$100 \\u2013 $130\",\n    \"$130 \\u2013 $160\",\n    \"$160 \\u2013 $200\",\n    \"Less than $100\",\n    \"More than $200\"\n  ],\n  \"booking_likelihood\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\"\n  ],\n  \"compare_expectation\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"expensiveness\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"fairness\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"transparency\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"clarity\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"trust_level\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"5\"\n  ],\n  \"would_continue\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\"\n  ],\n  \"memory_check\": [\n    \"dontknow\",\n    \"partitioned\",\n    \"total\"\n  ],\n  \"gender\": [\n    \"Female\",\n    \"Male\"\n  ],\n  \"student_status\": [\n    \"Full-time student\",\n    \"Not a student\"\n  ],\n  \"would_book\": [\n    0,\n    1\n  ],\n  \"group\": [\n    \"control\",\n    \"treatment\"\n  ]\n}\n\nMarginal distributions and numeric summaries:\n{\n  \"age\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"18-24 years old\",\n      \"25-34 years old\",\n      \"35-44 years old\",\n      \"45-54 years old\",\n      \"55-64 years old\"\n    ],\n    \"counts\": {\n      \"18-24 years old\": 33,\n      \"25-34 years old\": 15,\n      \"35-44 years old\": 1,\n      \"45-54 years old\": 1,\n      \"55-64 years old\": 1\n    },\n    \"proportions\": {\n      \"18-24 years old\": 0.6471,\n      \"25-34 years old\": 0.2941,\n      \"35-44 years old\": 0.0196,\n      \"45-54 years old\": 0.0196,\n      \"55-64 years old\": 0.0196\n    }\n  },\n  \"race\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"Asian\",\n      \"White or Caucasian\",\n      \"Black or African American\",\n      \"Other\",\n      \"Hispanic or Latino\"\n    ],\n    \"counts\": {\n      \"Asian\": 46,\n      \"White or Caucasian\": 2,\n      \"Black or African American\": 1,\n      \"Other\": 1,\n      \"Hispanic or Latino\": 1\n    },\n    \"proportions\": {\n      \"Asian\": 0.902,\n      \"White or Caucasian\": 0.0392,\n      \"Black or African American\": 0.0196,\n      \"Other\": 0.0196,\n      \"Hispanic or Latino\": 0.0196\n    }\n  },\n  \"annual_income\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"Less than $25,000\",\n      \"Prefer not to say\",\n      \"$50,000 \\u2013 $100,000\",\n      \"More than $100,000\",\n      \"$25,000 \\u2013 $50,000\"\n    ],\n    \"counts\": {\n      \"Less than $25,000\": 31,\n      \"Prefer not to say\": 9,\n      \"$50,000 \\u2013 $100,000\": 5,\n      \"More than $100,000\": 4,\n      \"$25,000 \\u2013 $50,000\": 2\n    },\n    \"proportions\": {\n      \"Less than $25,000\": 0.6078,\n      \"Prefer not to say\": 0.1765,\n      \"$50,000 \\u2013 $100,000\": 0.098,\n      \"More than $100,000\": 0.0784,\n      \"$25,000 \\u2013 $50,000\": 0.0392\n    }\n  },\n  \"booking_frequency\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"2\\u20133 times per year\",\n      \"More than 6 times per year\",\n      \"4\\u20136 times per year\",\n      \"Once a year or less\",\n      \"Never\"\n    ],\n    \"counts\": {\n      \"2\\u20133 times per year\": 18,\n      \"More than 6 times per year\": 13,\n      \"4\\u20136 times per year\": 11,\n      \"Once a year or less\": 7,\n      \"Never\": 2\n    },\n    \"proportions\": {\n      \"2\\u20133 times per year\": 0.3529,\n      \"More than 6 times per year\": 0.2549,\n      \"4\\u20136 times per year\": 0.2157,\n      \"Once a year or less\": 0.1373,\n      \"Never\": 0.0392\n    }\n  },\n  \"price_sensitivity\": {\n    \"n_unique_non_null\": 4,\n    \"unique_values\": [\n      \"4\",\n      \"5\",\n      \"3\",\n      \"2\"\n    ],\n    \"counts\": {\n      \"4\": 25,\n      \"5\": 13,\n      \"3\": 11,\n      \"2\": 2\n    },\n    \"proportions\": {\n      \"4\": 0.4902,\n      \"5\": 0.2549,\n      \"3\": 0.2157,\n      \"2\": 0.0392\n    }\n  },\n  \"attention_to_add_fees\": {\n    \"n_unique_non_null\": 4,\n    \"unique_values\": [\n      \"4\",\n      \"3\",\n      \"2\",\n      \"5\"\n    ],\n    \"counts\": {\n      \"4\": 15,\n      \"3\": 14,\n      \"2\": 11,\n      \"5\": 11\n    },\n    \"proportions\": {\n      \"4\": 0.2941,\n      \"3\": 0.2745,\n      \"2\": 0.2157,\n      \"5\": 0.2157\n    }\n  },\n  \"price_expectation\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"$100 \\u2013 $130\",\n      \"$130 \\u2013 $160\",\n      \"$160 \\u2013 $200\",\n      \"Less than $100\",\n      \"More than $200\"\n    ],\n    \"counts\": {\n      \"$100 \\u2013 $130\": 21,\n      \"$130 \\u2013 $160\": 16,\n      \"$160 \\u2013 $200\": 7,\n      \"Less than $100\": 5,\n      \"More than $200\": 2\n    },\n    \"proportions\": {\n      \"$100 \\u2013 $130\": 0.4118,\n      \"$130 \\u2013 $160\": 0.3137,\n      \"$160 \\u2013 $200\": 0.1373,\n      \"Less than $100\": 0.098,\n      \"More than $200\": 0.0392\n    }\n  },\n  \"booking_likelihood\": {\n    \"n_unique_non_null\": 4,\n    \"unique_values\": [\n      \"3\",\n      \"2\",\n      \"4\",\n      \"1\"\n    ],\n    \"counts\": {\n      \"3\": 25,\n      \"2\": 12,\n      \"4\": 10,\n      \"1\": 4\n    },\n    \"proportions\": {\n      \"3\": 0.4902,\n      \"2\": 0.2353,\n      \"4\": 0.1961,\n      \"1\": 0.0784\n    }\n  },\n  \"compare_expectation\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"4\",\n      \"3\",\n      \"2\",\n      \"5\",\n      \"1\"\n    ],\n    \"counts\": {\n      \"4\": 20,\n      \"3\": 17,\n      \"2\": 9,\n      \"5\": 3,\n      \"1\": 2\n    },\n    \"proportions\": {\n      \"4\": 0.3922,\n      \"3\": 0.3333,\n      \"2\": 0.1765,\n      \"5\": 0.0588,\n      \"1\": 0.0392\n    }\n  },\n  \"expensiveness\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"3\",\n      \"4\",\n      \"2\",\n      \"5\",\n      \"1\"\n    ],\n    \"counts\": {\n      \"3\": 24,\n      \"4\": 18,\n      \"2\": 5,\n      \"5\": 3,\n      \"1\": 1\n    },\n    \"proportions\": {\n      \"3\": 0.4706,\n      \"4\": 0.3529,\n      \"2\": 0.098,\n      \"5\": 0.0588,\n      \"1\": 0.0196\n    }\n  },\n  \"fairness\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"3\",\n      \"4\",\n      \"2\",\n      \"1\",\n      \"5\"\n    ],\n    \"counts\": {\n      \"3\": 29,\n      \"4\": 12,\n      \"2\": 7,\n      \"1\": 2,\n      \"5\": 1\n    },\n    \"proportions\": {\n      \"3\": 0.5686,\n      \"4\": 0.2353,\n      \"2\": 0.1373,\n      \"1\": 0.0392,\n      \"5\": 0.0196\n    }\n  },\n  \"transparency\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"3\",\n      \"2\",\n      \"4\",\n      \"5\",\n      \"1\"\n    ],\n    \"counts\": {\n      \"3\": 20,\n      \"2\": 15,\n      \"4\": 8,\n      \"5\": 4,\n      \"1\": 4\n    },\n    \"proportions\": {\n      \"3\": 0.3922,\n      \"2\": 0.2941,\n      \"4\": 0.1569,\n      \"5\": 0.0784,\n      \"1\": 0.0784\n    }\n  },\n  \"clarity\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"4\",\n      \"3\",\n      \"2\",\n      \"5\",\n      \"1\"\n    ],\n    \"counts\": {\n      \"4\": 17,\n      \"3\": 15,\n      \"2\": 12,\n      \"5\": 4,\n      \"1\": 3\n    },\n    \"proportions\": {\n      \"4\": 0.3333,\n      \"3\": 0.2941,\n      \"2\": 0.2353,\n      \"5\": 0.0784,\n      \"1\": 0.0588\n    }\n  },\n  \"trust_level\": {\n    \"n_unique_non_null\": 5,\n    \"unique_values\": [\n      \"3\",\n      \"4\",\n      \"2\",\n      \"1\",\n      \"5\"\n    ],\n    \"counts\": {\n      \"3\": 24,\n      \"4\": 11,\n      \"2\": 10,\n      \"1\": 4,\n      \"5\": 2\n    },\n    \"proportions\": {\n      \"3\": 0.4706,\n      \"4\": 0.2157,\n      \"2\": 0.1961,\n      \"1\": 0.0784,\n      \"5\": 0.0392\n    }\n  },\n  \"would_continue\": {\n    \"n_unique_non_null\": 4,\n    \"unique_values\": [\n      \"3\",\n      \"4\",\n      \"2\",\n      \"1\"\n    ],\n    \"counts\": {\n      \"3\": 22,\n      \"4\": 17,\n      \"2\": 9,\n      \"1\": 3\n    },\n    \"proportions\": {\n      \"3\": 0.4314,\n      \"4\": 0.3333,\n      \"2\": 0.1765,\n      \"1\": 0.0588\n    }\n  },\n  \"memory_check\": {\n    \"n_unique_non_null\": 3,\n    \"unique_values\": [\n      \"partitioned\",\n      \"total\",\n      \"dontknow\"\n    ],\n    \"counts\": {\n      \"partitioned\": 23,\n      \"total\": 20,\n      \"dontknow\": 8\n    },\n    \"proportions\": {\n      \"partitioned\": 0.451,\n      \"total\": 0.3922,\n      \"dontknow\": 0.1569\n    }\n  },\n  \"gender\": {\n    \"n_unique_non_null\": 2,\n    \"unique_values\": [\n      \"Female\",\n      \"Male\"\n    ],\n    \"counts\": {\n      \"Female\": 31,\n      \"Male\": 20\n    },\n    \"proportions\": {\n      \"Female\": 0.6078,\n      \"Male\": 0.3922\n    }\n  },\n  \"student_status\": {\n    \"n_unique_non_null\": 2,\n    \"unique_values\": [\n      \"Full-time student\",\n      \"Not a student\"\n    ],\n    \"counts\": {\n      \"Full-time student\": 48,\n      \"Not a student\": 3\n    },\n    \"proportions\": {\n      \"Full-time student\": 0.9412,\n      \"Not a student\": 0.0588\n    }\n  },\n  \"would_book\": {\n    \"n_unique_non_null\": 2,\n    \"unique_values\": [\n      \"1\",\n      \"0\"\n    ],\n    \"counts\": {\n      \"1\": 26,\n      \"0\": 25\n    },\n    \"proportions\": {\n      \"1\": 0.5098,\n      \"0\": 0.4902\n    }\n  },\n  \"group\": {\n    \"n_unique_non_null\": 2,\n    \"unique_values\": [\n      \"control\",\n      \"treatment\"\n    ],\n    \"counts\": {\n      \"control\": 26,\n      \"treatment\": 25\n    },\n    \"proportions\": {\n      \"control\": 0.5098,\n      \"treatment\": 0.4902\n    }\n  }\n}\n\nConditional target rates to preserve:\n{\n  \"age\": {\n    \"18-24 years old\": 2.8788,\n    \"25-34 years old\": 2.5333,\n    \"35-44 years old\": 4.0,\n    \"45-54 years old\": 4.0,\n    \"55-64 years old\": 2.0\n  },\n  \"race\": {\n    \"Asian\": 2.8043,\n    \"Black or African American\": 4.0,\n    \"Hispanic or Latino\": 2.0,\n    \"Other\": 3.0,\n    \"White or Caucasian\": 2.5\n  },\n  \"annual_income\": {\n    \"$25,000 \\u2013 $50,000\": 2.5,\n    \"$50,000 \\u2013 $100,000\": 2.6,\n    \"Less than $25,000\": 2.9355,\n    \"More than $100,000\": 2.75,\n    \"Prefer not to say\": 2.5556\n  },\n  \"booking_frequency\": {\n    \"2\\u20133 times per year\": 3.0,\n    \"4\\u20136 times per year\": 2.5455,\n    \"More than 6 times per year\": 2.9231,\n    \"Never\": 1.5,\n    \"Once a year or less\": 2.8571\n  },\n  \"price_sensitivity\": {\n    \"2\": 3.5,\n    \"3\": 2.8182,\n    \"4\": 2.84,\n    \"5\": 2.6154\n  },\n  \"attention_to_add_fees\": {\n    \"2\": 3.0909,\n    \"3\": 2.5714,\n    \"4\": 3.1333,\n    \"5\": 2.3636\n  },\n  \"price_expectation\": {\n    \"$100 \\u2013 $130\": 2.8571,\n    \"$130 \\u2013 $160\": 3.0625,\n    \"$160 \\u2013 $200\": 2.7143,\n    \"Less than $100\": 1.8,\n    \"More than $200\": 3.0\n  },\n  \"gender\": {\n    \"Female\": 2.6774,\n    \"Male\": 3.0\n  },\n  \"student_status\": {\n    \"Full-time student\": 2.8333,\n    \"Not a student\": 2.3333\n  },\n  \"group\": {\n    \"control\": 2.7692,\n    \"treatment\": 2.84\n  }\n}\n\nImportant numeric correlations to roughly preserve:\n{}\n\nLogical constraints:\n[\n  \"gender should only use its observed binary values\",\n  \"student_status should only use its observed binary values\",\n  \"would_book should only use its observed binary values\",\n  \"group should only use its observed binary values\",\n  \"age should only use observed category labels\",\n  \"race should only use observed category labels\",\n  \"annual_income should only use observed category labels\",\n  \"booking_frequency should only use observed category labels\",\n  \"price_sensitivity should only use observed category labels\",\n  \"attention_to_add_fees should only use observed category labels\",\n  \"Preserve the observed distribution across group\",\n  \"Preserve the relationship between group and booking_likelihood\"\n]\n\nTarget column:\n- The outcome/target column is booking_likelihood\n- Preserve its relationship with the other columns\n- Do not directly rebalance the target column unless explicitly instructed\n\nTreatment relationship:\n- The treatment/grouping column is group\n- Preserve a realistic relationship between group and booking_likelihood\n- Observed target rates by group:\n{\n  \"control\": 2.7692,\n  \"treatment\": 2.84\n}\n\nProtected outcome-like columns:\n    - The following columns must NOT be intentionally balanced, equalized, smoothed, or made more uniform:\n    [\n  \"booking_likelihood\",\n  \"would_book\",\n  \"compare_expectation\",\n  \"expensiveness\",\n  \"fairness\",\n  \"transparency\",\n  \"clarity\",\n  \"trust_level\",\n  \"would_continue\",\n  \"memory_check\"\n]\n\n    - Preserve their original marginal distributions as closely as possible.\n    - If these columns are naturally skewed or imbalanced in the source data, keep that skew realistic in the new rows.\n    - Only rebalance pre-treatment covariates and group sizes when instructed.\n    - Do not make protected outcome-like columns look artificially balanced.\n\nBalance handling mode: preserve\n\nInstructions:\n- Preserve the original observed structure in the new rows.\n- If the source dataset is already balanced, keep it balanced.\n- If the source dataset has imbalance, do not intentionally correct it.\n- Match the observed group-size distribution and the observed within-group covariate distributions as closely as possible.\n- Keep the relationship between predictors, group, and booking_likelihood realistic.\n\nDetected imbalance summary:\n{\n  \"group_size\": {\n    \"group_col\": \"group\",\n    \"counts\": {\n      \"control\": 26,\n      \"treatment\": 25\n    },\n    \"shares\": {\n      \"control\": 0.5098,\n      \"treatment\": 0.4902\n    },\n    \"max_share_diff\": 0.0196,\n    \"imbalance_ratio\": 1.04,\n    \"status\": \"balanced\"\n  },\n  \"covariates\": {\n    \"age\": {\n      \"column\": \"age\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"18-24 years old\": 0.6923,\n          \"25-34 years old\": 0.2308,\n          \"35-44 years old\": 0.0,\n          \"45-54 years old\": 0.0385,\n          \"55-64 years old\": 0.0385\n        },\n        \"treatment\": {\n          \"18-24 years old\": 0.6,\n          \"25-34 years old\": 0.36,\n          \"35-44 years old\": 0.04,\n          \"45-54 years old\": 0.0,\n          \"55-64 years old\": 0.0\n        }\n      },\n      \"share_gap_by_category\": {\n        \"18-24 years old\": 0.0923,\n        \"25-34 years old\": 0.1292,\n        \"35-44 years old\": 0.04,\n        \"45-54 years old\": 0.0385,\n        \"55-64 years old\": 0.0385\n      },\n      \"max_category_share_gap\": 0.1292,\n      \"status\": \"balanced\"\n    },\n    \"race\": {\n      \"column\": \"race\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"Asian\": 0.8846,\n          \"Black or African American\": 0.0385,\n          \"Hispanic or Latino\": 0.0,\n          \"Other\": 0.0,\n          \"White or Caucasian\": 0.0769\n        },\n        \"treatment\": {\n          \"Asian\": 0.92,\n          \"Black or African American\": 0.0,\n          \"Hispanic or Latino\": 0.04,\n          \"Other\": 0.04,\n          \"White or Caucasian\": 0.0\n        }\n      },\n      \"share_gap_by_category\": {\n        \"Asian\": 0.0354,\n        \"Black or African American\": 0.0385,\n        \"Hispanic or Latino\": 0.04,\n        \"Other\": 0.04,\n        \"White or Caucasian\": 0.0769\n      },\n      \"max_category_share_gap\": 0.0769,\n      \"status\": \"balanced\"\n    },\n    \"annual_income\": {\n      \"column\": \"annual_income\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"$25,000 \\u2013 $50,000\": 0.0385,\n          \"$50,000 \\u2013 $100,000\": 0.1154,\n          \"Less than $25,000\": 0.5385,\n          \"More than $100,000\": 0.1154,\n          \"Prefer not to say\": 0.1923\n        },\n        \"treatment\": {\n          \"$25,000 \\u2013 $50,000\": 0.04,\n          \"$50,000 \\u2013 $100,000\": 0.08,\n          \"Less than $25,000\": 0.68,\n          \"More than $100,000\": 0.04,\n          \"Prefer not to say\": 0.16\n        }\n      },\n      \"share_gap_by_category\": {\n        \"$25,000 \\u2013 $50,000\": 0.0015,\n        \"$50,000 \\u2013 $100,000\": 0.0354,\n        \"Less than $25,000\": 0.1415,\n        \"More than $100,000\": 0.0754,\n        \"Prefer not to say\": 0.0323\n      },\n      \"max_category_share_gap\": 0.1415,\n      \"status\": \"balanced\"\n    },\n    \"booking_frequency\": {\n      \"column\": \"booking_frequency\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"2\\u20133 times per year\": 0.3846,\n          \"4\\u20136 times per year\": 0.2308,\n          \"More than 6 times per year\": 0.2692,\n          \"Never\": 0.0,\n          \"Once a year or less\": 0.1154\n        },\n        \"treatment\": {\n          \"2\\u20133 times per year\": 0.32,\n          \"4\\u20136 times per year\": 0.2,\n          \"More than 6 times per year\": 0.24,\n          \"Never\": 0.08,\n          \"Once a year or less\": 0.16\n        }\n      },\n      \"share_gap_by_category\": {\n        \"2\\u20133 times per year\": 0.0646,\n        \"4\\u20136 times per year\": 0.0308,\n        \"More than 6 times per year\": 0.0292,\n        \"Never\": 0.08,\n        \"Once a year or less\": 0.0446\n      },\n      \"max_category_share_gap\": 0.08,\n      \"status\": \"balanced\"\n    },\n    \"price_sensitivity\": {\n      \"column\": \"price_sensitivity\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"2\": 0.0385,\n          \"3\": 0.1923,\n          \"4\": 0.5,\n          \"5\": 0.2692\n        },\n        \"treatment\": {\n          \"2\": 0.04,\n          \"3\": 0.24,\n          \"4\": 0.48,\n          \"5\": 0.24\n        }\n      },\n      \"share_gap_by_category\": {\n        \"2\": 0.0015,\n        \"3\": 0.0477,\n        \"4\": 0.02,\n        \"5\": 0.0292\n      },\n      \"max_category_share_gap\": 0.0477,\n      \"status\": \"balanced\"\n    },\n    \"attention_to_add_fees\": {\n      \"column\": \"attention_to_add_fees\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"2\": 0.2308,\n          \"3\": 0.2308,\n          \"4\": 0.3846,\n          \"5\": 0.1538\n        },\n        \"treatment\": {\n          \"2\": 0.2,\n          \"3\": 0.32,\n          \"4\": 0.2,\n          \"5\": 0.28\n        }\n      },\n      \"share_gap_by_category\": {\n        \"2\": 0.0308,\n        \"3\": 0.0892,\n        \"4\": 0.1846,\n        \"5\": 0.1262\n      },\n      \"max_category_share_gap\": 0.1846,\n      \"status\": \"imbalanced\"\n    },\n    \"price_expectation\": {\n      \"column\": \"price_expectation\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"$100 \\u2013 $130\": 0.4615,\n          \"$130 \\u2013 $160\": 0.3462,\n          \"$160 \\u2013 $200\": 0.1154,\n          \"Less than $100\": 0.0769,\n          \"More than $200\": 0.0\n        },\n        \"treatment\": {\n          \"$100 \\u2013 $130\": 0.36,\n          \"$130 \\u2013 $160\": 0.28,\n          \"$160 \\u2013 $200\": 0.16,\n          \"Less than $100\": 0.12,\n          \"More than $200\": 0.08\n        }\n      },\n      \"share_gap_by_category\": {\n        \"$100 \\u2013 $130\": 0.1015,\n        \"$130 \\u2013 $160\": 0.0662,\n        \"$160 \\u2013 $200\": 0.0446,\n        \"Less than $100\": 0.0431,\n        \"More than $200\": 0.08\n      },\n      \"max_category_share_gap\": 0.1015,\n      \"status\": \"balanced\"\n    },\n    \"gender\": {\n      \"column\": \"gender\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"Female\": 0.7308,\n          \"Male\": 0.2692\n        },\n        \"treatment\": {\n          \"Female\": 0.48,\n          \"Male\": 0.52\n        }\n      },\n      \"share_gap_by_category\": {\n        \"Female\": 0.2508,\n        \"Male\": 0.2508\n      },\n      \"max_category_share_gap\": 0.2508,\n      \"status\": \"imbalanced\"\n    },\n    \"student_status\": {\n      \"column\": \"student_status\",\n      \"group_col\": \"group\",\n      \"shares_within_group\": {\n        \"control\": {\n          \"Full-time student\": 0.9615,\n          \"Not a student\": 0.0385\n        },\n        \"treatment\": {\n          \"Full-time student\": 0.92,\n          \"Not a student\": 0.08\n        }\n      },\n      \"share_gap_by_category\": {\n        \"Full-time student\": 0.0415,\n        \"Not a student\": 0.0415\n      },\n      \"max_category_share_gap\": 0.0415,\n      \"status\": \"balanced\"\n    }\n  }\n}\n\nInstructions:\n1. Generate exactly 1000 new rows.\n2. Do not copy any existing row.\n3. For low-cardinality discrete columns, only use observed category labels.\n4. Keep numeric values plausible and within observed ranges unless a small amount of realistic variation is needed.\n5. Preserve the important relationships in the summary above.\n6. Output ONLY CSV with a header row.\n7. Output only the new rows, not the original rows."
+}

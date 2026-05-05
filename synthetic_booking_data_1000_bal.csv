@@ -1,0 +1,1001 @@
+﻿gender,age,race,student_status,annual_income,booking_frequency,price_sensitivity,attention_to_add_fees,price_expectation,would_book,booking_likelihood,compare_expectation,expensiveness,fairness,transparency,clarity,trust_level,would_continue,memory_check,group
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,2,$130 – $160,1,4,4,2,4,4,5,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$100 – $130,1,2,4,4,3,2,1,3,2,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,3,$160 – $200,1,3,4,4,4,3,3,3,2,partitioned,treatment
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",Once a year or less,4,3,Less than $100,0,2,3,3,3,2,1,3,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,Never,4,3,$160 – $200,0,2,3,2,3,1,2,2,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$130 – $160,0,3,4,5,1,3,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,4,$100 – $130,1,4,4,3,4,3,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Once a year or less,5,3,$100 – $130,0,3,3,4,3,3,2,4,2,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,Less than $100,0,2,3,3,3,4,2,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$100 – $130,0,3,2,4,3,3,4,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,$130 – $160,0,3,4,4,3,3,3,4,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$130 – $160,1,3,3,3,3,3,3,4,2,partitioned,control
+Female,18-24 years old,White or Caucasian,Full-time student,"More than $100,000",More than 6 times per year,5,4,$130 – $160,1,3,3,4,2,2,2,2,4,partitioned,control
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",Once a year or less,4,2,$160 – $200,0,4,4,4,3,3,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,5,4,Less than $100,0,1,2,3,2,2,4,2,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,3,Less than $100,0,2,4,4,3,2,3,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$100 – $130,1,3,3,4,3,2,4,2,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,0,3,4,3,4,1,3,3,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,$130 – $160,1,3,4,4,4,2,2,4,4,dontknow,treatment
+Female,25-34 years old,Asian,Not a student,"$50,000 – $100,000",4–6 times per year,4,3,$130 – $160,0,2,3,3,3,4,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,3,More than $200,1,3,2,4,2,3,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,Less than $100,0,1,2,3,3,1,3,3,2,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$130 – $160,1,4,4,3,4,3,3,4,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,4,$100 – $130,1,3,3,4,3,1,2,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$130 – $160,1,4,4,3,3,2,4,2,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,2,$130 – $160,0,3,4,2,3,3,4,4,4,partitioned,treatment
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$130 – $160,1,4,3,3,4,3,4,2,4,total,treatment
+Female,45-54 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,5,$130 – $160,0,2,4,3,3,2,3,3,2,partitioned,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,5,$100 – $130,0,2,2,3,3,1,5,4,3,partitioned,treatment
+Male,18-24 years old,Other,Not a student,"Less than $25,000",More than 6 times per year,2,3,$130 – $160,1,3,4,2,4,3,3,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,3,$130 – $160,1,3,3,4,2,4,4,3,3,total,control
+Male,18-24 years old,Other,Full-time student,Prefer not to say,Once a year or less,2,2,$100 – $130,1,4,3,3,4,4,3,3,4,total,treatment
+Female,18-24 years old,Asian,Not a student,"$25,000 – $50,000",2–3 times per year,3,4,$100 – $130,1,3,1,3,3,2,2,3,4,dontknow,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,3,$130 – $160,1,3,4,3,3,3,3,2,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,0,4,4,3,4,3,4,3,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,0,4,3,1,4,4,4,4,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,2,$100 – $130,0,3,4,2,3,3,5,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$160 – $200,0,2,1,4,3,2,2,2,3,total,control
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,0,2,3,4,3,4,3,1,2,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,3,$160 – $200,0,3,4,3,2,1,5,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Never,4,3,$100 – $130,1,2,3,4,3,1,2,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,1,2,2,4,1,1,3,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,0,2,3,4,3,1,3,1,3,total,control
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",4–6 times per year,3,3,More than $200,1,3,3,3,3,4,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$130 – $160,0,2,4,4,3,3,2,2,3,total,control
+Male,18-24 years old,White or Caucasian,Full-time student,"More than $100,000",4–6 times per year,2,4,$100 – $130,0,3,4,2,3,3,4,4,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,0,3,2,3,3,3,4,3,3,total,control
+Male,18-24 years old,Black or African American,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,3,$130 – $160,1,3,4,4,2,2,2,2,3,total,control
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",Once a year or less,4,2,Less than $100,0,2,3,3,3,2,3,2,1,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$130 – $160,0,3,4,4,4,3,2,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,3,4,$130 – $160,1,3,3,4,4,5,3,5,4,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",Never,3,5,$100 – $130,0,1,3,5,2,3,2,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,4,$130 – $160,1,2,3,3,3,2,1,1,2,dontknow,control
+Male,18-24 years old,Hispanic or Latino,Full-time student,"$50,000 – $100,000",2–3 times per year,5,5,$100 – $130,0,2,2,4,3,5,4,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,4,3,3,3,1,3,2,4,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$160 – $200,1,4,4,3,5,4,4,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,$130 – $160,0,3,3,3,3,5,3,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,5,$100 – $130,0,2,4,4,2,3,4,3,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$160 – $200,1,4,3,2,4,4,5,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$160 – $200,1,4,5,2,4,2,4,3,4,total,treatment
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,1,3,4,4,2,2,2,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$100 – $130,1,3,4,3,3,4,2,4,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,1,2,3,3,3,3,2,2,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$160 – $200,1,2,2,4,2,3,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$130 – $160,1,3,3,4,3,2,4,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$130 – $160,0,3,3,3,3,1,2,3,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,Less than $100,0,2,4,3,3,3,3,5,4,partitioned,treatment
+Female,25-34 years old,Black or African American,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$100 – $130,0,1,1,5,1,2,1,1,1,total,control
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,4,5,$130 – $160,0,2,3,4,3,3,3,3,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,4,$100 – $130,0,2,3,4,3,5,4,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$160 – $200,0,1,3,4,1,2,3,3,1,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,0,3,3,4,3,3,3,2,2,total,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,5,$130 – $160,1,4,3,2,5,5,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,3,$160 – $200,1,2,2,2,4,2,3,1,2,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,1,3,3,3,3,2,3,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,4,2,$160 – $200,0,2,3,3,2,5,4,4,1,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,4,$130 – $160,0,3,4,4,3,3,5,4,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,5,$100 – $130,0,2,3,4,2,3,5,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,3,$100 – $130,0,2,3,4,3,2,2,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$100 – $130,0,3,1,4,3,2,4,3,2,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$100 – $130,0,2,3,3,3,2,4,2,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,5,$130 – $160,1,4,4,3,4,3,5,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,3,4,$100 – $130,1,3,4,4,3,2,3,2,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,2,$100 – $130,1,3,4,4,3,3,2,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,4,Less than $100,0,2,2,4,2,3,3,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,5,$130 – $160,0,2,2,4,2,4,3,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,More than $200,0,3,4,4,2,5,3,3,3,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,1,3,3,4,2,2,4,1,1,total,control
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",Never,4,2,$100 – $130,0,2,3,3,3,3,3,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$130 – $160,1,4,4,4,3,3,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,0,2,2,4,3,3,2,3,3,partitioned,control
+Female,55-64 years old,Black or African American,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,3,1,3,3,3,4,3,4,dontknow,control
+Male,25-34 years old,Hispanic or Latino,Full-time student,"Less than $25,000",2–3 times per year,3,5,Less than $100,1,2,2,3,3,5,2,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,4,$130 – $160,0,2,1,4,2,1,3,3,2,total,control
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,4,$100 – $130,0,3,3,4,3,2,2,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,5,More than $200,1,3,4,4,4,3,5,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",Never,4,2,$130 – $160,0,3,4,3,3,3,3,3,4,total,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,1,2,1,3,3,1,3,3,3,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$100 – $130,1,4,4,2,4,4,4,5,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,3,3,4,4,4,4,3,3,dontknow,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,Less than $100,0,1,2,3,3,2,4,2,1,dontknow,treatment
+Female,18-24 years old,Other,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,1,3,3,3,3,2,4,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,4,2,$100 – $130,1,3,3,3,3,3,3,2,2,total,treatment
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$160 – $200,1,2,4,4,3,2,2,1,2,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$130 – $160,0,2,2,4,3,2,2,2,1,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$100 – $130,0,4,4,3,3,3,4,3,4,total,control
+Male,25-34 years old,Asian,Not a student,Prefer not to say,More than 6 times per year,3,5,Less than $100,0,1,3,3,2,2,1,1,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,2,$130 – $160,1,4,4,1,4,3,2,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,5,$100 – $130,0,2,3,3,4,3,4,3,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,5,Less than $100,1,2,2,4,2,3,1,3,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$130 – $160,1,3,4,3,4,2,3,5,2,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,Less than $100,1,3,3,3,4,4,3,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,2,$100 – $130,0,2,2,2,3,3,3,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,5,$130 – $160,0,2,3,4,3,3,2,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,2,$130 – $160,1,3,4,1,4,3,4,5,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,3,$100 – $130,1,3,4,3,3,3,2,5,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,5,$100 – $130,0,3,3,3,3,3,2,2,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$100 – $130,1,4,3,3,3,3,5,3,4,total,control
+Female,18-24 years old,Asian,Not a student,"More than $100,000",2–3 times per year,4,5,$130 – $160,1,3,4,3,3,3,2,4,3,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,3,$130 – $160,1,3,3,3,4,2,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,More than $200,1,3,4,5,3,3,3,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,2,3,4,3,3,2,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,3,$100 – $130,0,2,3,4,3,3,2,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$160 – $200,1,4,5,2,3,4,5,3,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$100 – $130,0,3,2,3,3,2,3,3,3,total,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,3,3,3,2,2,3,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,1,3,3,3,3,3,2,3,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$130 – $160,0,1,2,4,2,2,2,1,1,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,4,4,$130 – $160,0,2,3,4,3,3,1,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,3,$160 – $200,0,2,3,3,1,2,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,5,3,$160 – $200,0,2,3,4,3,2,2,3,2,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$160 – $200,0,3,4,4,4,4,4,3,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$100 – $130,0,4,4,4,3,4,5,4,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,5,$100 – $130,0,2,3,4,3,5,3,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,5,$160 – $200,1,3,4,3,3,2,4,4,4,partitioned,treatment
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,5,$100 – $130,0,4,3,4,4,4,5,4,4,partitioned,treatment
+Male,18-24 years old,Hispanic or Latino,Full-time student,Prefer not to say,More than 6 times per year,3,5,Less than $100,0,2,3,4,3,5,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,Less than $100,0,2,4,5,3,2,1,2,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,4,$100 – $130,0,2,2,3,3,4,2,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,5,$100 – $130,1,3,4,4,3,3,4,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,2,$130 – $160,1,4,5,3,3,5,4,4,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,2,$100 – $130,0,2,3,3,3,4,2,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,5,More than $200,0,2,2,5,3,3,3,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,2,$130 – $160,0,2,3,4,2,2,5,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$100 – $130,1,3,5,3,4,2,2,4,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,Less than $100,0,2,3,4,2,2,4,1,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$130 – $160,1,3,5,2,3,2,4,3,3,total,treatment
+Female,45-54 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$130 – $160,0,3,1,3,3,4,4,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,3,4,$100 – $130,1,3,4,2,4,3,4,4,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,2,5,Less than $100,0,1,1,3,1,3,3,1,2,partitioned,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,2,Less than $100,1,3,3,3,4,4,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,5,5,$100 – $130,0,2,3,3,3,3,2,4,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,1,4,3,2,3,5,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,5,5,$100 – $130,0,2,3,3,2,5,4,3,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$130 – $160,1,3,4,4,3,3,4,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,$160 – $200,1,3,4,3,4,3,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,5,4,$130 – $160,0,3,4,3,2,3,4,4,4,partitioned,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$100 – $130,1,2,2,4,2,3,2,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,3,$100 – $130,1,3,1,3,3,4,3,5,4,partitioned,treatment
+Male,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",2–3 times per year,3,3,$100 – $130,1,3,3,3,3,3,4,2,4,total,treatment
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$130 – $160,1,4,4,3,3,3,3,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,2,$100 – $130,0,3,2,4,3,3,4,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,4,$160 – $200,1,3,5,3,3,5,5,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$100 – $130,1,3,3,2,3,3,4,3,2,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,$100 – $130,1,4,3,3,4,2,3,4,4,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$130 – $160,0,2,3,4,2,3,4,3,1,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,0,4,4,2,5,5,4,5,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,3,4,$100 – $130,1,3,4,4,3,1,3,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,4,5,2,4,4,2,2,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$130 – $160,0,3,3,3,3,4,2,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$100 – $130,1,3,4,3,4,3,4,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,1,4,4,3,3,5,2,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$100 – $130,0,3,4,3,3,4,4,5,4,dontknow,treatment
+Female,55-64 years old,White or Caucasian,Full-time student,"More than $100,000",2–3 times per year,4,5,$130 – $160,0,1,3,5,2,3,2,2,1,total,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$130 – $160,1,3,3,4,3,2,2,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,2,5,$100 – $130,0,3,5,2,3,4,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$130 – $160,1,3,4,3,3,2,3,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,5,$100 – $130,0,2,3,3,3,2,1,1,1,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,2,Less than $100,0,2,4,2,2,4,4,3,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,5,$100 – $130,0,3,3,4,3,3,3,1,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,Less than $100,0,2,3,3,3,3,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,3,5,3,3,3,4,5,3,total,treatment
+Male,25-34 years old,White or Caucasian,Full-time student,"$50,000 – $100,000",Once a year or less,4,4,$100 – $130,1,3,3,4,3,2,3,3,4,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,5,5,$130 – $160,0,2,2,4,3,3,4,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$130 – $160,0,3,3,3,4,3,1,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,4,$130 – $160,0,3,4,4,3,3,4,2,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$130 – $160,1,3,4,4,3,3,3,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,1,3,3,3,3,5,2,5,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$130 – $160,0,2,2,3,2,4,2,3,2,partitioned,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",Once a year or less,5,2,$130 – $160,0,3,3,3,2,1,2,2,3,total,control
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",Once a year or less,5,5,$130 – $160,0,2,3,4,3,2,3,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$130 – $160,1,4,5,3,4,4,4,3,4,partitioned,treatment
+Female,25-34 years old,Hispanic or Latino,Full-time student,"$25,000 – $50,000",Never,3,5,$160 – $200,0,1,2,4,2,2,3,2,1,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,1,3,4,4,3,2,3,3,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$100 – $130,1,3,4,3,4,2,3,2,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,$160 – $200,1,3,2,5,3,2,2,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,3,3,$130 – $160,0,2,4,5,3,2,2,2,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,3,$100 – $130,0,2,1,4,3,2,2,1,1,partitioned,treatment
+Female,25-34 years old,Asian,Not a student,"Less than $25,000",Once a year or less,5,4,$100 – $130,0,2,4,4,3,3,2,3,2,total,control
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,3,$100 – $130,0,3,2,3,3,3,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$130 – $160,1,2,3,5,3,2,2,2,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$130 – $160,1,4,4,4,2,3,3,1,2,total,treatment
+Female,18-24 years old,Asian,Not a student,Prefer not to say,More than 6 times per year,4,3,$100 – $130,0,3,2,3,2,2,3,2,3,total,control
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$160 – $200,0,1,2,5,2,3,2,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,3,$130 – $160,1,3,3,3,3,3,4,4,4,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,3,$130 – $160,0,4,4,3,3,3,2,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,3,3,$100 – $130,1,3,4,3,3,4,3,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,5,$100 – $130,0,2,2,4,3,2,3,4,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,$100 – $130,0,1,2,4,3,1,2,1,1,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,Less than $100,1,3,4,4,3,4,3,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,4,$130 – $160,1,3,4,4,3,4,4,4,3,partitioned,treatment
+Male,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$130 – $160,0,3,4,4,4,1,4,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,2,$100 – $130,0,3,2,1,3,2,5,3,2,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,$100 – $130,1,3,1,4,3,2,3,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Never,5,3,$160 – $200,0,2,3,3,3,3,4,4,4,dontknow,treatment
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,Never,4,4,$100 – $130,0,2,3,4,3,2,2,2,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,1,4,3,4,3,3,4,3,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$160 – $200,0,1,2,5,2,2,1,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,4,3,2,4,4,4,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$130 – $160,1,4,4,2,4,3,2,2,4,total,treatment
+Female,35-44 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,3,$100 – $130,1,4,4,2,4,2,4,5,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,3,3,2,3,2,4,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$100 – $130,1,3,4,3,3,1,1,3,4,partitioned,control
+Female,18-24 years old,Black or African American,Full-time student,Prefer not to say,2–3 times per year,4,4,$160 – $200,0,3,4,3,2,3,2,2,2,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$130 – $160,1,3,3,3,4,1,4,3,3,total,control
+Female,35-44 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,1,4,4,3,4,5,4,3,4,total,treatment
+Female,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",2–3 times per year,4,4,More than $200,1,4,4,3,3,4,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,3,$160 – $200,0,2,2,4,3,2,3,4,1,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$130 – $160,0,2,2,4,3,2,1,1,1,partitioned,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$100 – $130,1,4,4,3,3,2,2,2,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,More than $200,1,3,3,4,3,3,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,4,3,$130 – $160,1,4,3,3,4,5,5,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,1,4,5,2,4,5,5,5,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$160 – $200,1,4,4,2,3,1,4,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,Less than $100,1,2,4,4,1,4,4,1,2,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,5,$160 – $200,0,2,3,4,3,3,4,4,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,2,$160 – $200,0,3,2,3,2,1,2,2,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$100 – $130,1,4,5,3,3,5,5,3,4,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,5,2,$100 – $130,1,3,4,3,2,3,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,$130 – $160,1,2,4,4,2,3,2,3,4,total,treatment
+Male,45-54 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,5,$100 – $130,0,3,3,3,3,2,2,4,3,partitioned,control
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,3,Less than $100,1,3,4,3,3,2,4,2,3,total,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$160 – $200,0,3,4,4,3,4,5,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,2,$100 – $130,0,2,3,3,3,3,2,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$100 – $130,1,4,4,3,3,2,4,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$100 – $130,1,2,4,4,2,2,2,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$160 – $200,1,3,3,3,3,3,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,5,4,$130 – $160,1,4,3,3,4,3,4,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,Less than $100,0,2,3,4,3,3,2,3,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,4,$100 – $130,1,3,2,3,2,3,5,4,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,3,$100 – $130,0,2,2,3,3,4,3,3,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,4,Less than $100,0,2,3,3,3,2,3,1,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,3,$130 – $160,0,2,3,3,2,1,1,2,1,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,0,3,3,4,4,3,4,4,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$100 – $130,0,3,4,3,4,3,3,3,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$100 – $130,0,3,5,4,3,3,4,5,4,total,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,1,3,3,3,4,3,3,4,4,partitioned,treatment
+Male,18-24 years old,White or Caucasian,Not a student,Prefer not to say,2–3 times per year,4,3,$100 – $130,0,3,4,3,3,3,1,3,3,total,control
+Male,25-34 years old,Black or African American,Full-time student,"$50,000 – $100,000",4–6 times per year,5,2,$130 – $160,0,2,2,4,3,4,4,3,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,3,$160 – $200,0,2,3,5,1,2,2,2,1,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$130 – $160,0,3,4,4,3,3,1,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,2,$100 – $130,0,3,3,3,3,2,3,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,Less than $100,1,3,4,3,4,3,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$130 – $160,0,3,4,4,2,3,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$100 – $130,0,3,2,4,3,3,3,4,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$130 – $160,0,2,4,3,4,4,3,4,4,dontknow,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$100 – $130,1,4,3,2,4,4,5,4,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,2,$100 – $130,1,4,4,2,5,4,4,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,3,4,3,3,3,5,3,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,Less than $100,0,1,2,3,2,2,3,3,1,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,5,$100 – $130,1,3,4,3,4,2,2,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$130 – $160,1,3,3,2,3,2,3,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,2,$130 – $160,1,4,4,2,4,3,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$130 – $160,0,2,3,5,2,1,4,2,2,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,Once a year or less,3,3,$100 – $130,0,3,4,3,4,2,3,4,4,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$100 – $130,1,4,5,3,4,3,4,5,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,3,5,$130 – $160,1,2,3,3,1,4,4,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,4,More than $200,1,4,5,2,4,2,3,4,4,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,3,2,Less than $100,0,3,3,3,3,4,4,3,3,total,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,$100 – $130,1,3,4,4,3,2,4,3,4,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,4,4,$100 – $130,1,3,5,2,4,3,3,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,2,$160 – $200,0,1,1,5,1,2,1,1,1,partitioned,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$100 – $130,1,3,3,3,3,1,4,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,4,$100 – $130,1,3,4,3,3,3,5,2,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,0,3,3,5,2,2,2,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Never,4,4,$100 – $130,0,1,2,5,2,1,2,3,1,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$100 – $130,0,3,5,3,4,2,4,4,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$160 – $200,1,3,3,4,3,2,2,1,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,3,$100 – $130,0,2,4,3,3,2,2,3,2,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$160 – $200,0,2,2,5,3,2,3,2,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,2,$130 – $160,1,3,4,4,3,1,2,3,2,total,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$130 – $160,1,4,4,3,4,2,2,3,4,partitioned,control
+Female,45-54 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,5,3,$130 – $160,0,3,4,3,3,1,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,4,$100 – $130,0,4,4,4,3,4,3,3,4,dontknow,control
+Female,45-54 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,4,4,4,3,2,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,2,$100 – $130,1,4,4,1,4,4,2,2,4,total,control
+Female,45-54 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,3,$160 – $200,0,3,3,4,4,3,3,4,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,2,$100 – $130,0,2,3,3,2,2,2,2,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$130 – $160,0,3,2,4,3,2,2,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$160 – $200,1,3,3,3,3,3,3,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,Less than $100,0,1,2,3,1,2,3,2,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,2,4,Less than $100,1,3,2,3,4,1,2,2,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,More than $200,1,3,5,3,3,2,4,3,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,5,$160 – $200,0,2,4,4,3,3,3,3,3,partitioned,treatment
+Female,35-44 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,5,$130 – $160,1,3,3,3,3,4,2,3,3,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,5,More than $200,0,3,3,4,3,3,4,3,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$100 – $130,0,1,2,4,1,2,1,1,2,partitioned,control
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$160 – $200,1,3,2,3,3,3,3,4,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,2,3,4,2,3,2,1,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,5,4,$160 – $200,0,1,2,5,1,2,2,2,1,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,Less than $100,0,1,1,4,1,5,2,2,2,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,5,5,$100 – $130,0,1,3,4,3,1,3,1,1,total,control
+Female,35-44 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,2,$100 – $130,1,4,5,2,4,4,4,4,4,partitioned,treatment
+Female,35-44 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,1,4,4,2,4,5,4,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$100 – $130,1,2,4,4,4,2,3,2,2,partitioned,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,Prefer not to say,Once a year or less,3,2,$130 – $160,1,3,2,3,4,3,2,2,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,2,2,$130 – $160,1,4,4,2,4,5,5,3,3,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Never,5,2,$160 – $200,0,1,3,4,2,2,3,2,3,total,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,0,2,2,3,1,3,4,3,2,total,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",Once a year or less,3,2,$100 – $130,1,3,3,3,3,3,2,3,3,total,control
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,0,2,3,4,1,3,2,2,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,3,5,$130 – $160,1,2,3,3,3,2,3,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$100 – $130,1,4,4,3,4,5,4,5,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,4,5,Less than $100,0,1,2,4,1,1,2,3,1,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,3,4,4,3,4,2,2,3,total,control
+Female,25-34 years old,Other,Full-time student,"Less than $25,000",4–6 times per year,4,2,$100 – $130,1,3,3,3,3,3,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"$50,000 – $100,000",2–3 times per year,4,3,$100 – $130,0,1,1,3,3,3,1,2,1,total,control
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$160 – $200,1,3,4,3,4,2,3,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,5,$100 – $130,0,2,4,5,2,3,1,1,2,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,5,$130 – $160,1,4,4,2,3,4,3,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,$130 – $160,1,3,4,4,4,3,5,4,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,2,4,$130 – $160,1,3,4,3,3,3,2,3,3,total,control
+Female,55-64 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,3,3,$100 – $130,0,1,1,4,2,1,2,2,1,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,More than $200,1,4,4,2,3,3,5,4,4,partitioned,treatment
+Female,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$100 – $130,1,4,3,3,3,5,2,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,3,5,$130 – $160,0,3,2,3,3,5,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$160 – $200,0,2,2,3,2,2,3,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,1,3,4,4,2,4,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,3,$130 – $160,0,2,4,3,4,2,3,3,4,dontknow,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,3,2,$100 – $130,1,3,4,2,3,4,2,3,3,total,treatment
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,Once a year or less,5,3,$100 – $130,0,2,2,4,3,2,2,1,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,3,$130 – $160,1,3,2,4,3,1,3,2,2,partitioned,treatment
+Male,18-24 years old,Other,Full-time student,"Less than $25,000",Never,4,3,$130 – $160,0,3,4,3,3,4,2,1,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,3,$100 – $130,0,3,4,3,3,3,1,3,2,total,control
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,Less than $100,1,3,4,3,4,5,5,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,5,3,Less than $100,0,1,2,3,2,2,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,5,$100 – $130,1,2,4,3,3,1,4,3,3,total,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,0,3,3,3,3,3,4,4,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,4,Less than $100,1,2,4,3,4,3,3,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$100 – $130,0,3,3,3,3,3,4,3,3,total,treatment
+Male,18-24 years old,Other,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,0,2,3,2,3,4,1,2,1,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,5,$130 – $160,1,3,3,3,3,3,2,3,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,2,$100 – $130,1,3,4,3,2,3,2,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",More than 6 times per year,4,2,$100 – $130,1,3,3,4,3,3,2,3,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,5,5,Less than $100,0,1,3,4,2,2,3,2,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,5,3,$130 – $160,1,3,5,4,4,3,3,1,2,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,2,$130 – $160,0,3,4,2,3,3,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$100 – $130,1,3,4,3,3,4,2,4,3,partitioned,control
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,5,Less than $100,0,2,3,3,3,3,4,3,4,partitioned,treatment
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",2–3 times per year,5,3,$100 – $130,0,3,4,3,3,3,4,4,4,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,4,$100 – $130,1,4,4,2,3,4,4,4,3,partitioned,treatment
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",2–3 times per year,5,5,Less than $100,1,3,4,3,3,2,3,2,3,total,control
+Male,25-34 years old,Black or African American,Full-time student,"Less than $25,000",4–6 times per year,5,4,Less than $100,0,2,1,4,2,2,3,1,3,total,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,3,$130 – $160,1,3,2,3,4,3,3,2,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,$130 – $160,0,3,4,3,2,1,3,3,3,total,control
+Male,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$100 – $130,1,3,5,4,3,4,2,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,5,4,$130 – $160,1,3,4,4,4,3,4,2,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,4,$130 – $160,0,3,3,3,3,3,3,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,4,$100 – $130,1,3,4,4,3,5,3,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$100 – $130,0,2,3,4,1,2,4,1,2,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,3,$100 – $130,1,4,4,3,4,5,4,3,4,total,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,2,$100 – $130,0,2,2,2,2,3,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$160 – $200,1,4,4,2,4,3,4,5,4,total,treatment
+Female,35-44 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$100 – $130,0,3,4,3,3,2,5,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,3,3,4,2,3,4,2,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,1,3,3,3,3,5,2,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,3,$130 – $160,1,3,4,3,4,1,3,3,3,total,control
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,4,3,4,4,4,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,2,$130 – $160,0,2,2,4,3,2,4,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,4,$130 – $160,1,3,3,4,3,2,3,3,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,1,3,3,4,3,3,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"$25,000 – $50,000",4–6 times per year,2,5,$130 – $160,1,3,4,2,3,3,4,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,4,5,$160 – $200,1,3,3,3,3,3,3,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,2,$130 – $160,1,3,4,3,3,5,4,4,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,4,2,$160 – $200,0,3,2,4,3,2,3,2,2,total,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,3,More than $200,0,2,4,4,3,2,3,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,4,4,3,3,2,1,3,3,total,control
+Female,25-34 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,0,2,4,3,3,2,3,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$130 – $160,1,3,3,4,3,2,2,2,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,3,$130 – $160,1,3,4,4,3,3,4,1,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,5,4,3,4,4,3,4,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,Less than $100,0,1,3,4,3,3,2,2,2,total,control
+Male,25-34 years old,Asian,Not a student,"$50,000 – $100,000",Once a year or less,5,5,$100 – $130,0,2,4,3,3,3,3,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,4,3,$160 – $200,1,3,4,5,3,4,4,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,4,$100 – $130,0,3,4,3,4,3,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,1,3,4,4,3,2,2,1,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,2,2,3,4,1,1,2,2,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$130 – $160,0,3,2,3,4,3,3,2,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,0,3,3,3,3,4,4,3,4,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,5,$160 – $200,0,2,4,4,3,3,3,3,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,5,5,$100 – $130,1,3,4,3,4,3,5,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,3,3,4,3,2,3,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,3,4,3,4,4,3,4,total,control
+Female,45-54 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,$100 – $130,1,4,5,3,3,2,2,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,More than $200,1,3,3,4,3,5,4,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$100 – $130,1,4,4,2,3,4,4,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,3,Less than $100,1,2,3,4,4,2,4,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,5,2,$100 – $130,1,3,4,4,4,3,3,3,3,partitioned,treatment
+Male,25-34 years old,Hispanic or Latino,Full-time student,"$50,000 – $100,000",4–6 times per year,4,4,$100 – $130,1,3,2,3,4,3,4,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,2,3,$100 – $130,1,3,4,2,4,4,3,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,4,2,$130 – $160,1,3,3,3,3,3,3,3,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,4,$160 – $200,0,1,2,5,2,2,2,2,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,3,4,4,3,3,2,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,4,Less than $100,0,2,3,3,3,2,2,1,2,total,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,Once a year or less,5,3,More than $200,0,2,3,5,3,4,3,4,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,4,$130 – $160,1,3,3,3,3,2,2,2,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,2,$100 – $130,0,3,5,3,3,2,3,4,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,5,$160 – $200,1,3,3,4,3,5,2,3,3,partitioned,treatment
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$100 – $130,1,3,5,3,3,1,3,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$100 – $130,1,4,3,3,3,4,4,5,4,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,3,4,$160 – $200,0,3,4,4,2,1,1,3,3,total,control
+Female,18-24 years old,Asian,Not a student,"More than $100,000",4–6 times per year,4,5,$100 – $130,0,1,1,4,1,2,2,1,1,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,0,2,3,4,3,3,2,4,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,4,$160 – $200,0,3,4,4,3,3,2,3,3,partitioned,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$160 – $200,0,1,1,5,3,2,2,2,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,0,3,4,3,3,3,3,3,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,$100 – $130,1,3,3,3,3,3,4,3,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,4,4,$100 – $130,1,3,3,3,4,2,2,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$160 – $200,0,3,4,4,3,3,3,3,3,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,Prefer not to say,Once a year or less,3,2,$130 – $160,1,4,3,3,4,2,4,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$130 – $160,1,4,4,3,3,3,5,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$160 – $200,0,2,3,3,3,2,2,1,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$160 – $200,0,3,4,3,3,3,3,4,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$100 – $130,1,3,4,3,3,2,4,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,3,5,$130 – $160,0,1,2,3,3,2,2,1,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,5,$100 – $130,0,3,4,3,3,3,4,3,3,partitioned,treatment
+Female,45-54 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,4,Less than $100,1,4,4,2,2,3,4,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,0,3,3,2,3,5,5,4,3,partitioned,treatment
+Male,18-24 years old,Other,Full-time student,"Less than $25,000",2–3 times per year,3,3,$130 – $160,0,4,2,2,3,3,4,4,4,total,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,3,3,$100 – $130,0,2,3,3,3,2,4,4,3,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$160 – $200,1,3,2,3,4,3,3,4,3,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",More than 6 times per year,4,2,$100 – $130,0,3,2,2,3,3,4,3,4,total,treatment
+Male,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",More than 6 times per year,3,3,$100 – $130,0,1,2,2,2,3,4,3,2,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,3,2,3,3,3,4,1,2,total,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,5,5,Less than $100,0,1,1,5,1,2,2,1,1,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Never,5,3,$130 – $160,0,2,2,4,3,2,3,2,3,total,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,3,$100 – $130,0,2,3,4,2,2,1,2,3,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,5,$160 – $200,0,2,3,4,3,3,4,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,2,5,$100 – $130,1,4,4,2,4,4,5,4,4,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,4,4,2,4,3,5,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$100 – $130,1,3,4,3,3,4,1,1,4,total,control
+Female,45-54 years old,White or Caucasian,Full-time student,"Less than $25,000",2–3 times per year,5,2,$100 – $130,0,3,4,3,3,3,2,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$130 – $160,0,2,2,3,3,2,3,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,4,$100 – $130,1,3,2,4,3,3,3,3,4,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,More than $200,1,3,4,3,4,3,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,1,3,3,4,2,2,1,3,1,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$160 – $200,1,4,4,3,3,3,4,4,4,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,4,3,$130 – $160,0,3,4,3,1,1,3,2,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,1,4,5,4,3,2,4,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$160 – $200,0,2,2,3,3,2,1,3,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$130 – $160,1,3,4,2,4,3,4,4,4,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$130 – $160,0,2,2,5,3,5,3,3,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$130 – $160,1,3,4,3,4,5,3,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$130 – $160,1,4,4,3,4,5,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$100 – $130,0,3,3,4,3,4,4,3,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,0,3,4,4,3,3,2,3,3,partitioned,treatment
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",Once a year or less,5,5,More than $200,1,4,3,4,4,5,4,5,4,partitioned,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,4,5,$130 – $160,1,3,4,3,4,4,5,4,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$100 – $130,0,3,3,3,3,4,4,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,0,2,3,4,2,3,4,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",Once a year or less,4,2,$160 – $200,1,4,4,3,3,1,3,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,2,$100 – $130,0,2,4,3,3,3,2,1,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$100 – $130,0,3,3,3,2,3,4,2,4,partitioned,control
+Female,25-34 years old,White or Caucasian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,2,$130 – $160,0,3,1,4,3,2,3,4,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$130 – $160,1,4,4,3,3,2,2,2,4,dontknow,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,4,$130 – $160,1,3,3,3,3,3,3,2,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,Less than $100,1,4,4,3,3,2,3,3,4,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$130 – $160,0,3,3,3,4,2,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,4,2,$100 – $130,0,3,2,3,3,5,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$160 – $200,1,3,2,3,3,3,2,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,3,$100 – $130,0,1,2,4,3,2,2,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,3,$130 – $160,1,4,4,2,4,3,2,3,4,dontknow,control
+Male,18-24 years old,White or Caucasian,Full-time student,"More than $100,000",2–3 times per year,3,3,$100 – $130,0,1,2,3,3,3,2,3,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,1,3,4,3,4,4,4,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$130 – $160,0,2,2,4,3,3,2,3,3,partitioned,control
+Female,25-34 years old,White or Caucasian,Full-time student,Prefer not to say,4–6 times per year,5,2,$100 – $130,0,1,3,5,2,1,1,3,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,1,3,3,3,3,3,5,4,3,dontknow,treatment
+Female,18-24 years old,Black or African American,Full-time student,"More than $100,000",4–6 times per year,4,2,$100 – $130,0,2,2,3,3,4,5,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,3,Less than $100,0,3,4,3,4,5,3,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$100 – $130,0,3,4,4,4,3,2,3,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,Less than $100,0,1,1,4,3,2,2,2,1,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$130 – $160,0,2,3,3,2,2,3,3,2,total,control
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",4–6 times per year,3,5,$100 – $130,0,2,2,4,3,1,2,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$100 – $130,1,3,4,4,3,3,3,3,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$100 – $130,0,1,1,5,1,1,2,1,1,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,3,3,3,3,3,2,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,$100 – $130,1,3,4,3,3,2,3,3,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$130 – $160,1,4,2,4,4,3,3,4,4,total,control
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",Never,4,2,$160 – $200,0,3,3,3,3,2,3,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$100 – $130,1,4,4,3,4,3,5,5,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$130 – $160,0,2,2,4,2,3,3,4,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$160 – $200,1,3,4,4,3,3,2,3,3,partitioned,treatment
+Female,45-54 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,3,5,$100 – $130,1,3,3,3,2,3,3,2,3,partitioned,control
+Female,45-54 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,5,3,$160 – $200,0,2,3,4,3,3,2,1,2,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,0,3,2,3,3,3,4,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,2,$160 – $200,0,3,4,3,3,3,3,3,4,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$100 – $130,0,3,4,4,2,2,1,2,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,3,2,$130 – $160,0,2,2,3,2,2,4,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,3,$100 – $130,0,3,3,3,3,3,2,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,Less than $100,0,3,2,3,3,3,3,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$130 – $160,1,3,3,4,3,2,3,1,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,1,4,4,2,3,3,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,5,5,$100 – $130,0,1,1,5,1,1,2,3,2,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,Less than $100,0,1,3,4,3,3,4,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,5,3,$100 – $130,0,2,5,4,2,3,2,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$130 – $160,1,3,2,4,3,4,4,3,4,total,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,2,$100 – $130,1,4,3,4,2,2,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,$160 – $200,0,2,2,4,3,2,2,1,1,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$160 – $200,1,3,2,3,3,2,3,3,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,2,$130 – $160,1,3,4,1,3,3,5,2,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,4,5,$130 – $160,0,2,3,4,2,4,3,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$130 – $160,1,3,4,3,5,3,3,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,5,$100 – $130,0,2,4,3,3,4,3,4,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,4,5,$100 – $130,1,4,4,3,4,5,2,4,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$100 – $130,1,4,2,3,3,3,4,4,4,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$100 – $130,1,4,4,1,4,4,2,4,4,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$130 – $160,1,3,4,4,3,3,3,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,3,$100 – $130,1,4,5,2,4,3,4,3,3,total,control
+Female,18-24 years old,Hispanic or Latino,Full-time student,"$50,000 – $100,000",2–3 times per year,4,3,More than $200,1,3,3,5,3,4,5,3,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,2,More than $200,0,2,3,4,3,2,4,2,3,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,1,4,4,3,4,5,5,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,4,$100 – $130,0,3,2,3,4,3,4,3,4,total,control
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,5,3,$160 – $200,0,2,1,5,2,1,3,3,2,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,4,4,3,4,3,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$160 – $200,1,3,3,3,2,5,2,4,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,2,$160 – $200,0,3,3,3,3,3,4,3,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,0,2,4,3,3,3,4,1,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$130 – $160,1,3,4,3,3,3,2,3,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,0,2,4,4,2,3,4,3,3,partitioned,treatment
+Male,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,3,4,3,4,3,2,3,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$100 – $130,1,3,4,3,3,3,3,5,4,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,5,$130 – $160,1,2,2,3,1,4,3,3,3,partitioned,treatment
+Female,18-24 years old,Black or African American,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,3,$100 – $130,1,3,3,4,3,2,4,4,4,total,control
+Female,18-24 years old,Asian,Not a student,Prefer not to say,2–3 times per year,5,4,Less than $100,0,2,3,4,2,1,2,2,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$100 – $130,1,4,3,2,5,4,5,5,4,total,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$100 – $130,1,3,2,3,3,2,2,4,2,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,5,$100 – $130,1,2,3,3,3,2,3,4,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$100 – $130,1,3,4,3,3,5,3,3,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,Less than $100,0,1,4,5,3,3,3,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,2,$100 – $130,0,3,4,4,3,3,2,4,2,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$100 – $130,1,4,5,1,5,5,5,5,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$130 – $160,1,3,2,3,3,4,5,4,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,3,$100 – $130,0,3,4,3,3,2,3,2,1,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,Less than $100,1,3,4,4,4,3,3,4,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,4,3,$100 – $130,1,3,4,3,3,5,3,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,2,$100 – $130,1,4,3,4,3,2,4,3,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$130 – $160,1,3,4,4,3,2,4,4,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$100 – $130,1,4,4,1,3,5,4,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",More than 6 times per year,4,3,$100 – $130,1,2,2,4,3,2,3,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,$100 – $130,1,3,4,4,4,2,3,3,4,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,3,$130 – $160,1,3,2,3,3,1,3,3,3,total,control
+Male,25-34 years old,White or Caucasian,Full-time student,"Less than $25,000",4–6 times per year,5,3,$160 – $200,0,2,3,5,3,1,4,2,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,0,3,2,3,3,4,4,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,1,4,4,3,4,3,5,3,4,total,control
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$130 – $160,0,3,4,3,3,4,4,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,4,3,$100 – $130,1,2,2,3,3,3,3,4,3,total,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,0,2,3,5,3,2,3,2,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$130 – $160,1,4,5,3,3,3,4,3,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,2,$100 – $130,0,1,2,3,3,2,1,2,1,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,5,$130 – $160,1,3,4,4,4,2,2,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$160 – $200,1,3,4,3,3,2,4,4,4,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,4,$100 – $130,0,1,1,4,1,2,1,3,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,3,2,5,3,5,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,2,4,$160 – $200,1,4,3,2,4,4,2,3,4,total,control
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",Once a year or less,4,2,$130 – $160,0,3,3,3,4,2,4,4,4,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$130 – $160,1,3,2,3,3,4,3,4,3,partitioned,treatment
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,Less than $100,1,2,3,4,3,2,3,4,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,5,$100 – $130,1,4,5,3,5,4,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,2,$130 – $160,0,3,3,3,3,2,3,2,2,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,0,2,4,4,3,4,4,3,3,total,control
+Male,25-34 years old,Asian,Not a student,Prefer not to say,2–3 times per year,4,5,$100 – $130,0,3,4,4,2,2,2,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,3,$100 – $130,1,4,3,2,4,4,4,4,4,total,control
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,4,5,4,3,3,3,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$160 – $200,0,2,3,4,1,2,3,2,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,4,$130 – $160,0,3,3,3,4,3,2,2,3,total,control
+Male,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,1,4,4,1,4,4,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,More than $200,0,3,4,3,4,3,2,3,3,total,treatment
+Female,18-24 years old,Black or African American,Full-time student,Prefer not to say,4–6 times per year,5,4,$100 – $130,1,3,4,3,3,3,3,3,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,3,4,$100 – $130,1,3,2,4,2,1,4,3,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,$160 – $200,0,2,3,4,3,2,3,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Once a year or less,4,3,$100 – $130,0,3,4,4,3,3,4,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,5,$130 – $160,1,2,1,5,3,2,2,4,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,4,$160 – $200,1,4,4,3,5,3,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,2,2,$130 – $160,1,4,5,2,3,2,2,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,Less than $100,0,2,3,3,3,3,2,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,5,3,$100 – $130,0,1,2,4,3,1,3,3,3,dontknow,control
+Male,25-34 years old,White or Caucasian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$130 – $160,0,3,2,3,3,2,2,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,2,$100 – $130,0,3,3,4,2,2,5,2,4,total,control
+Female,55-64 years old,White or Caucasian,Full-time student,Prefer not to say,More than 6 times per year,4,3,$130 – $160,0,1,1,5,1,2,3,2,3,dontknow,control
+Male,18-24 years old,White or Caucasian,Full-time student,Prefer not to say,4–6 times per year,4,2,$100 – $130,0,3,3,4,3,3,4,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,2,$100 – $130,0,4,4,4,3,3,2,3,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,3,3,2,3,2,2,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,2,3,$130 – $160,0,3,4,4,4,3,2,3,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,More than $200,1,3,3,4,4,4,3,5,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,$130 – $160,0,3,4,3,4,1,2,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,More than $200,1,3,2,4,3,3,4,4,3,total,treatment
+Female,45-54 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$130 – $160,1,3,3,4,3,2,5,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$100 – $130,1,3,3,3,3,3,2,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,5,$100 – $130,1,3,2,3,2,3,4,4,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,4,Less than $100,1,2,4,4,3,3,4,2,3,total,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,3,$130 – $160,1,3,4,3,2,4,4,4,4,total,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,"$50,000 – $100,000",4–6 times per year,3,2,$160 – $200,1,3,3,3,4,4,2,3,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,5,2,$100 – $130,0,3,3,4,3,2,1,3,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$160 – $200,0,2,2,3,2,1,1,3,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,2,$100 – $130,0,3,4,3,3,3,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$130 – $160,0,3,3,3,4,4,3,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,$130 – $160,1,3,4,4,3,3,3,4,2,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,2,$100 – $130,0,2,3,4,3,2,2,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,2,$160 – $200,0,3,2,2,4,4,4,4,4,total,treatment
+Female,18-24 years old,Asian,Not a student,Prefer not to say,4–6 times per year,3,3,$130 – $160,0,2,4,4,3,3,4,3,2,total,control
+Male,55-64 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,$160 – $200,1,3,3,4,2,3,3,3,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,More than $200,1,3,4,3,4,2,4,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$160 – $200,1,2,3,5,3,2,3,3,2,total,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,5,3,$130 – $160,1,4,5,3,3,4,4,5,4,total,treatment
+Female,25-34 years old,Hispanic or Latino,Full-time student,"Less than $25,000",Never,4,5,Less than $100,0,1,2,4,1,2,1,1,1,dontknow,treatment
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,0,2,4,4,3,5,2,3,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,2,4,$160 – $200,1,4,3,2,3,2,2,3,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,1,3,3,4,4,2,4,4,4,total,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,3,$130 – $160,0,3,5,3,4,1,4,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$130 – $160,1,4,4,3,3,4,4,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,2,$130 – $160,0,3,4,4,2,2,4,1,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,4,$100 – $130,1,3,4,3,3,2,2,2,3,partitioned,control
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,3,3,$100 – $130,0,1,2,4,3,1,2,1,1,total,control
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",Never,4,5,$130 – $160,1,4,4,3,3,4,5,2,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$130 – $160,1,3,4,4,3,3,2,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,3,$130 – $160,0,2,3,3,3,1,4,4,2,partitioned,control
+Male,18-24 years old,Black or African American,Full-time student,Prefer not to say,Once a year or less,3,5,$100 – $130,0,3,3,4,3,2,4,3,2,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,4,3,$100 – $130,0,1,2,4,3,3,2,3,1,dontknow,treatment
+Male,45-54 years old,Asian,Not a student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,1,2,3,3,3,3,3,2,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,More than $200,1,2,1,5,1,2,3,1,2,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,3,$160 – $200,1,3,2,4,3,3,3,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,2,$160 – $200,1,4,4,3,3,5,4,5,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$100 – $130,0,3,3,4,3,3,4,4,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,5,Less than $100,0,1,1,5,1,2,3,2,1,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$100 – $130,0,1,2,5,3,2,1,2,1,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,Less than $100,0,2,4,4,3,2,2,2,1,total,control
+Female,45-54 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,5,$160 – $200,0,3,4,3,4,4,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,4,$100 – $130,1,4,3,3,4,3,4,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,0,3,4,4,3,2,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,More than $200,0,4,4,4,5,2,4,4,4,total,treatment
+Female,18-24 years old,Asian,Not a student,"More than $100,000",4–6 times per year,4,2,$100 – $130,1,3,3,3,3,2,2,2,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,3,4,4,3,2,2,4,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,$100 – $130,0,3,4,4,2,2,3,2,2,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,4,2,$100 – $130,0,3,4,4,3,5,2,2,4,total,treatment
+Female,35-44 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$100 – $130,1,4,5,3,4,3,5,3,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,3,More than $200,1,3,4,3,4,5,4,4,4,partitioned,treatment
+Female,18-24 years old,Other,Full-time student,"Less than $25,000",2–3 times per year,5,4,$160 – $200,1,3,3,2,4,3,3,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$130 – $160,1,4,4,3,3,4,4,3,4,total,treatment
+Male,18-24 years old,Asian,Not a student,"$50,000 – $100,000",2–3 times per year,3,4,$130 – $160,1,4,5,1,5,3,3,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,5,4,$100 – $130,0,3,3,3,4,2,4,4,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",More than 6 times per year,3,4,$130 – $160,1,3,4,3,3,4,3,4,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,1,3,4,3,4,2,2,2,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,5,Less than $100,0,2,3,3,2,5,2,2,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$160 – $200,1,2,2,4,1,3,1,1,1,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,Less than $100,0,2,3,3,3,3,2,2,3,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$100 – $130,0,2,4,4,3,2,2,2,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,3,4,4,2,3,2,2,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,5,4,$130 – $160,1,3,3,4,3,3,3,3,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$130 – $160,1,3,4,1,4,3,2,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,4,$100 – $130,1,4,4,3,3,5,5,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,$130 – $160,0,2,4,3,2,2,2,3,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,0,2,2,4,3,3,3,3,3,total,control
+Female,18-24 years old,Asian,Not a student,"$50,000 – $100,000",More than 6 times per year,3,5,$100 – $130,0,2,3,3,3,2,3,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,5,$100 – $130,1,4,4,4,4,3,4,4,4,partitioned,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,1,3,2,4,3,2,4,3,3,total,control
+Female,55-64 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,2,$100 – $130,1,3,2,3,3,3,4,4,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$160 – $200,1,2,4,3,4,4,5,4,4,total,control
+Male,18-24 years old,Hispanic or Latino,Full-time student,Prefer not to say,2–3 times per year,3,5,$130 – $160,1,3,4,3,3,3,4,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,4,3,3,3,3,3,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,4,4,1,4,3,4,4,4,total,control
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,3,5,Less than $100,0,1,3,4,2,4,3,2,1,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$160 – $200,1,3,3,3,4,4,4,2,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$130 – $160,0,3,5,3,3,3,4,2,2,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,3,4,4,3,4,3,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,4,$100 – $130,1,3,4,4,4,3,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,Never,5,3,$100 – $130,0,1,4,5,3,2,3,2,3,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,More than $200,1,3,3,4,2,5,5,3,4,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,5,$130 – $160,0,3,3,3,4,5,4,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,3,4,$100 – $130,1,3,4,3,3,2,3,3,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,2,$100 – $130,1,2,3,4,4,3,4,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,4,3,$100 – $130,0,2,2,3,3,3,3,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,2,$100 – $130,1,4,3,2,3,5,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$100 – $130,1,3,3,3,3,2,3,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$130 – $160,1,3,4,3,4,5,4,5,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$130 – $160,1,4,4,3,5,3,3,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,0,3,4,3,3,3,2,3,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,3,3,4,3,3,2,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,3,4,$160 – $200,1,4,4,4,3,3,5,4,4,partitioned,treatment
+Male,25-34 years old,Asian,Not a student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,3,5,3,3,2,5,4,3,total,treatment
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$160 – $200,0,3,4,4,4,4,4,3,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$100 – $130,1,3,3,3,3,2,4,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,3,3,3,3,2,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,3,Less than $100,0,2,2,4,3,2,2,3,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$160 – $200,0,2,2,3,3,2,2,3,2,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,5,More than $200,0,2,3,5,3,4,2,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$160 – $200,0,2,3,4,2,2,3,2,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,$100 – $130,1,3,3,3,4,2,4,2,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$160 – $200,0,3,3,4,3,2,4,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,2,More than $200,1,4,3,3,5,2,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$160 – $200,1,4,4,4,4,3,3,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,$130 – $160,1,4,4,3,4,4,2,2,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$160 – $200,0,3,4,4,3,3,4,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$160 – $200,1,3,3,4,4,4,3,4,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,5,$130 – $160,1,4,4,2,4,5,5,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,2,$130 – $160,0,3,2,4,3,3,2,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,Less than $100,1,2,2,3,3,1,4,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$100 – $130,0,3,4,4,3,2,1,2,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,0,3,2,3,3,2,5,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,0,2,4,3,3,4,4,2,3,total,control
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,2,$100 – $130,0,3,3,3,3,3,4,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,4,$100 – $130,0,2,4,2,3,3,3,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,2,3,4,3,3,3,4,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,4,$130 – $160,0,3,2,3,3,3,5,4,4,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$160 – $200,0,3,3,3,3,3,4,4,3,total,treatment
+Female,25-34 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,4,3,$100 – $130,0,2,2,4,3,3,1,3,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,0,3,3,3,4,3,2,2,4,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,3,3,$100 – $130,0,3,1,3,3,3,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,2,$100 – $130,0,4,4,3,3,3,5,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,Less than $100,1,3,5,2,3,3,2,2,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,4,5,$130 – $160,0,2,2,4,4,3,2,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$130 – $160,1,2,2,4,3,3,3,3,2,partitioned,treatment
+Female,18-24 years old,Other,Full-time student,"$50,000 – $100,000",4–6 times per year,5,3,$160 – $200,0,1,2,4,2,3,3,1,2,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$160 – $200,0,2,3,5,2,3,2,1,2,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$100 – $130,1,4,4,4,4,4,3,4,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,$100 – $130,0,2,4,4,3,1,2,2,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,3,4,3,3,2,3,3,2,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,More than $200,1,4,5,4,3,5,5,3,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,4,$100 – $130,1,4,4,2,5,3,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$100 – $130,0,1,2,4,2,1,1,2,1,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$130 – $160,1,3,3,4,3,4,5,4,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,5,5,More than $200,0,1,2,5,2,3,1,2,1,partitioned,treatment
+Female,35-44 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,3,Less than $100,1,3,5,3,4,4,2,4,4,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$160 – $200,1,3,3,4,3,3,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,2,$130 – $160,1,4,5,3,4,3,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$130 – $160,1,4,4,3,3,4,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,5,4,Less than $100,0,1,2,5,3,2,1,2,1,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$100 – $130,1,4,2,3,4,2,4,2,4,total,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,5,3,$100 – $130,1,3,4,3,4,2,4,3,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,5,$100 – $130,0,3,3,2,4,3,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,3,5,$100 – $130,1,3,3,3,3,3,1,2,4,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,$130 – $160,0,3,3,3,3,4,2,4,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,4,$130 – $160,1,3,4,4,3,2,1,1,1,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,2,3,$130 – $160,1,4,4,3,4,3,4,5,3,partitioned,treatment
+Male,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",Never,3,3,$100 – $130,0,1,2,3,2,3,3,3,1,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,4,$100 – $130,0,3,4,3,3,5,3,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,Less than $100,0,2,3,4,3,3,2,2,1,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,3,Less than $100,0,1,2,4,1,3,2,1,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,0,3,3,3,3,2,2,4,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,4,5,$130 – $160,1,3,4,4,3,2,4,2,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,2,$130 – $160,0,3,3,5,3,2,4,2,4,total,treatment
+Female,25-34 years old,Hispanic or Latino,Full-time student,Prefer not to say,2–3 times per year,4,4,$130 – $160,0,2,3,3,3,2,2,5,4,total,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,5,3,$100 – $130,0,1,2,4,3,3,2,3,1,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,0,2,2,3,3,2,3,3,4,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,0,2,4,3,3,4,4,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,Never,4,3,$130 – $160,1,3,3,3,3,2,4,3,4,partitioned,treatment
+Female,55-64 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,4,4,$160 – $200,1,3,3,3,3,2,4,4,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,Less than $100,0,2,3,4,3,3,5,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,0,3,3,3,3,2,4,2,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,3,$100 – $130,1,3,4,2,3,5,4,3,4,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,4,3,3,3,3,4,3,4,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,3,$160 – $200,0,3,3,3,3,5,3,3,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$130 – $160,1,4,5,4,4,2,4,4,3,partitioned,treatment
+Female,25-34 years old,Hispanic or Latino,Full-time student,"Less than $25,000",2–3 times per year,3,2,Less than $100,1,3,3,3,4,4,3,3,3,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$130 – $160,0,3,4,3,4,1,1,3,4,dontknow,treatment
+Male,45-54 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,1,4,3,4,3,1,3,2,2,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,2,5,$100 – $130,0,2,4,3,2,5,2,3,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,5,$100 – $130,1,3,4,3,3,2,2,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,$100 – $130,0,3,5,4,3,2,2,2,4,total,control
+Male,25-34 years old,Hispanic or Latino,Full-time student,"Less than $25,000",2–3 times per year,5,2,Less than $100,1,3,4,3,4,2,5,4,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,4,$160 – $200,0,3,4,3,3,4,3,4,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,$160 – $200,0,3,4,3,4,2,2,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,5,$100 – $130,1,3,3,3,4,3,3,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,3,2,$130 – $160,1,3,2,2,3,2,2,2,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$130 – $160,1,4,4,3,3,3,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,2,Less than $100,0,2,3,3,3,2,3,3,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,1,3,4,3,4,3,4,3,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$130 – $160,0,3,4,3,4,3,3,4,3,dontknow,treatment
+Female,55-64 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$160 – $200,0,1,1,5,2,2,1,1,2,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,Less than $100,0,2,3,5,3,4,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,5,$160 – $200,0,2,3,3,3,5,4,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,0,3,4,3,4,4,4,3,4,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,$100 – $130,1,3,3,3,3,4,3,3,3,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,"$25,000 – $50,000",2–3 times per year,3,4,$130 – $160,0,3,3,3,3,2,4,3,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$130 – $160,0,2,3,3,3,3,2,1,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,3,$100 – $130,1,3,4,2,4,3,4,3,3,total,control
+Female,18-24 years old,Asian,Not a student,"$50,000 – $100,000",More than 6 times per year,3,5,Less than $100,0,1,3,3,2,3,4,2,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,3,$130 – $160,0,1,3,4,3,2,3,3,2,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,3,5,$100 – $130,1,4,4,3,4,3,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,4,$130 – $160,1,3,3,4,3,4,2,3,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,4,2,$100 – $130,1,3,2,3,3,3,4,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$130 – $160,1,3,2,3,3,2,3,2,3,partitioned,control
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",4–6 times per year,4,2,$100 – $130,1,2,4,4,3,1,3,1,1,total,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,4,4,$100 – $130,0,3,4,4,2,4,4,3,4,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,2,3,Less than $100,0,1,4,4,2,3,4,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,4,More than $200,1,3,4,3,3,4,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$100 – $130,1,3,4,3,3,3,4,3,4,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",Once a year or less,5,4,$130 – $160,0,3,3,3,3,4,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$100 – $130,1,3,4,3,3,4,5,4,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,2,$100 – $130,1,3,3,2,4,4,3,2,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,5,5,$130 – $160,1,4,3,3,4,5,4,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,2,$130 – $160,0,2,4,4,3,2,1,1,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$130 – $160,0,2,3,3,3,4,4,4,3,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,4,$130 – $160,0,3,4,4,3,3,1,3,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,3,$100 – $130,0,2,1,3,2,2,2,3,3,total,control
+Male,55-64 years old,Black or African American,Full-time student,"$25,000 – $50,000",2–3 times per year,4,2,$130 – $160,1,3,4,4,3,3,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,More than $200,1,4,4,3,4,3,4,4,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,Less than $100,1,3,5,3,4,4,5,3,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,2,$130 – $160,0,3,4,3,4,3,4,4,3,dontknow,treatment
+Female,25-34 years old,Asian,Full-time student,"$50,000 – $100,000",Once a year or less,4,5,$100 – $130,1,3,3,3,3,4,4,3,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,3,Less than $100,0,3,3,2,4,4,4,3,4,dontknow,treatment
+Female,18-24 years old,Asian,Not a student,"Less than $25,000",More than 6 times per year,5,4,$130 – $160,1,4,5,3,4,5,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Never,5,3,$100 – $130,0,1,3,5,2,2,3,2,3,partitioned,treatment
+Female,45-54 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,2,4,$130 – $160,1,4,5,3,4,5,4,3,4,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,$100 – $130,1,4,3,3,4,3,4,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,4,Less than $100,0,1,4,4,1,2,3,2,2,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,Never,3,2,$130 – $160,0,1,2,4,1,1,1,1,2,total,treatment
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",2–3 times per year,3,5,$100 – $130,0,1,2,5,1,1,1,1,1,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,0,3,3,4,3,2,1,3,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,4,$100 – $130,1,4,3,4,3,2,4,4,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,5,$100 – $130,1,4,3,2,4,4,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Once a year or less,5,3,$160 – $200,1,3,2,5,2,2,4,2,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,5,$130 – $160,1,3,3,4,3,2,3,4,3,partitioned,treatment
+Male,25-34 years old,White or Caucasian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,2,1,3,3,2,3,1,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,3,$160 – $200,1,3,4,4,3,3,3,3,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$100 – $130,1,3,3,4,3,3,2,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$100 – $130,1,3,4,3,3,2,3,2,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,4,5,$100 – $130,1,3,3,3,4,3,4,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,Less than $100,0,2,3,4,2,2,3,1,3,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,5,2,$130 – $160,1,3,2,3,4,1,2,3,3,dontknow,control
+Female,18-24 years old,Other,Full-time student,Prefer not to say,Once a year or less,2,5,$130 – $160,0,3,4,3,3,3,2,4,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$100 – $130,1,4,5,1,5,3,4,4,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,2,4,$130 – $160,1,4,4,2,4,3,3,4,3,partitioned,control
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,3,$130 – $160,1,3,4,3,4,3,4,3,3,total,treatment
+Male,55-64 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,5,$160 – $200,0,2,3,3,3,1,3,1,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,3,$100 – $130,1,3,3,3,3,2,2,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,5,Less than $100,1,2,4,4,2,5,2,3,2,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$160 – $200,1,4,4,2,4,4,4,4,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,5,5,$100 – $130,0,1,2,4,3,4,2,2,2,partitioned,control
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,3,2,4,3,3,4,3,4,total,control
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",Once a year or less,4,3,Less than $100,0,2,3,3,3,2,3,2,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,3,$130 – $160,0,3,4,3,3,3,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,1,4,5,3,4,3,3,5,4,total,control
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",2–3 times per year,4,2,$160 – $200,0,3,3,4,4,2,4,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,4,4,$100 – $130,1,4,4,2,4,5,4,5,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,0,2,4,4,3,3,2,2,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,Less than $100,0,2,3,4,3,3,4,4,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$100 – $130,1,4,5,3,4,3,5,3,3,total,treatment
+Male,25-34 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,5,3,$160 – $200,1,3,4,4,2,3,4,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$100 – $130,0,3,4,3,3,3,4,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,3,5,Less than $100,0,1,2,4,3,2,1,2,3,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$100 – $130,1,3,4,1,4,4,4,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,4,$100 – $130,1,4,4,3,4,3,3,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$100 – $130,1,3,4,4,3,2,4,3,4,dontknow,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Never,4,3,$100 – $130,0,2,3,3,3,2,3,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$130 – $160,1,3,4,3,3,3,1,2,3,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,1,3,4,3,4,3,3,3,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,4,$100 – $130,0,3,4,3,3,2,4,3,4,dontknow,control
+Female,25-34 years old,Other,Full-time student,"Less than $25,000",Never,3,5,$100 – $130,0,1,2,4,2,3,1,1,3,partitioned,treatment
+Female,35-44 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,3,2,$100 – $130,1,4,4,2,3,4,4,3,4,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$130 – $160,1,4,4,2,4,4,4,5,4,total,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,4,3,$130 – $160,1,3,4,4,3,3,5,2,4,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,"More than $100,000",4–6 times per year,5,5,$100 – $130,0,1,2,5,1,3,3,2,1,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,4,2,$130 – $160,1,4,4,1,4,2,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$130 – $160,0,4,4,3,4,2,4,4,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,3,$130 – $160,0,3,2,3,3,3,5,3,3,partitioned,control
+Female,45-54 years old,White or Caucasian,Full-time student,"Less than $25,000",Once a year or less,5,2,$100 – $130,0,2,2,4,3,3,2,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,3,$160 – $200,0,2,4,4,2,1,4,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$100 – $130,1,4,4,2,4,2,3,4,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,Never,3,3,$130 – $160,1,2,2,4,1,3,3,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,5,3,$100 – $130,0,3,3,4,3,3,4,4,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$130 – $160,1,3,2,4,2,2,4,3,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,3,Less than $100,0,1,2,5,2,1,1,1,1,dontknow,treatment
+Female,25-34 years old,Asian,Not a student,"$50,000 – $100,000",More than 6 times per year,4,3,$100 – $130,0,3,4,3,4,2,1,3,3,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,2,$130 – $160,0,3,4,3,3,2,3,4,3,total,control
+Female,55-64 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,4,$100 – $130,1,3,4,3,3,2,4,2,2,dontknow,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,5,$100 – $130,0,3,2,3,3,3,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$160 – $200,1,3,4,4,3,2,3,4,3,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,Less than $100,0,2,3,5,2,1,3,1,2,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$130 – $160,0,3,3,4,2,4,4,3,3,partitioned,treatment
+Female,35-44 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,5,$100 – $130,1,4,5,3,5,5,3,5,4,partitioned,treatment
+Male,18-24 years old,White or Caucasian,Full-time student,"More than $100,000",More than 6 times per year,5,4,$160 – $200,1,4,2,3,3,2,4,5,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$100 – $130,0,2,3,4,2,2,2,2,2,total,control
+Female,25-34 years old,White or Caucasian,Full-time student,"Less than $25,000",2–3 times per year,5,2,$130 – $160,1,3,4,3,3,2,3,2,4,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,Prefer not to say,Once a year or less,2,4,$160 – $200,1,4,3,3,4,4,4,3,4,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,4,4,Less than $100,0,2,4,3,3,3,4,2,1,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$100 – $130,1,3,4,4,4,1,3,5,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,3,3,3,3,5,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$160 – $200,1,3,3,3,3,2,3,4,4,total,treatment
+Female,35-44 years old,Hispanic or Latino,Full-time student,"Less than $25,000",4–6 times per year,5,2,$100 – $130,0,2,4,4,2,2,5,3,2,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,3,3,3,5,4,2,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,4,$130 – $160,1,4,2,4,3,5,3,5,3,total,control
+Male,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,1,3,2,3,3,2,3,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"More than $100,000",Once a year or less,5,4,$100 – $130,1,3,4,3,2,3,3,2,4,total,control
+Male,25-34 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$100 – $130,1,4,4,2,4,5,3,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,$160 – $200,1,3,3,4,3,3,4,3,3,dontknow,control
+Female,18-24 years old,White or Caucasian,Full-time student,"$50,000 – $100,000",4–6 times per year,4,2,$130 – $160,1,3,2,4,3,1,2,1,1,total,control
+Male,25-34 years old,Other,Full-time student,"Less than $25,000",Once a year or less,2,2,More than $200,1,4,4,3,4,3,3,3,4,total,treatment
+Female,45-54 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$100 – $130,1,4,4,2,4,2,4,4,4,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,0,2,3,4,3,4,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,$160 – $200,0,3,3,3,4,2,2,3,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,2,$100 – $130,1,3,3,2,4,3,3,3,2,total,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,$130 – $160,1,4,4,4,3,3,4,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,1,4,4,2,4,4,3,4,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,4,4,$130 – $160,1,3,3,4,3,2,4,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,3,1,4,4,3,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,Less than $100,1,3,4,3,3,3,2,4,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,4,4,4,1,2,2,3,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",4–6 times per year,5,2,$100 – $130,1,3,4,3,3,3,3,2,3,total,control
+Male,18-24 years old,Asian,Not a student,Prefer not to say,Never,4,4,$130 – $160,0,2,2,3,2,3,3,3,2,partitioned,treatment
+Female,25-34 years old,White or Caucasian,Full-time student,"Less than $25,000",4–6 times per year,5,2,$100 – $130,1,3,4,4,3,4,2,3,3,dontknow,control
+Female,55-64 years old,White or Caucasian,Full-time student,Prefer not to say,Once a year or less,4,3,$100 – $130,0,1,2,4,2,3,3,2,1,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,5,4,$130 – $160,0,3,4,4,3,2,5,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,0,4,3,2,3,4,4,3,4,partitioned,treatment
+Female,18-24 years old,Asian,Not a student,"$50,000 – $100,000",2–3 times per year,5,2,$100 – $130,1,3,3,4,3,2,3,2,2,total,treatment
+Female,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,4,3,$100 – $130,1,3,4,3,3,3,4,1,3,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,2,4,4,3,3,3,3,2,partitioned,control
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$160 – $200,1,4,4,2,3,3,5,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,4,4,$100 – $130,1,3,2,3,3,4,2,3,3,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,3,5,$160 – $200,1,3,3,3,3,3,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,2,3,$100 – $130,1,3,1,3,2,2,4,3,3,dontknow,treatment
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,More than $200,1,3,2,3,4,2,4,3,3,total,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,5,$100 – $130,1,3,4,4,2,1,2,2,4,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$130 – $160,0,3,3,4,3,4,4,4,3,partitioned,treatment
+Male,25-34 years old,White or Caucasian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,2,4,3,3,4,4,4,partitioned,control
+Female,25-34 years old,Asian,Not a student,"$25,000 – $50,000",2–3 times per year,4,5,$100 – $130,0,3,2,5,3,2,3,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,2,3,$130 – $160,1,4,4,4,4,2,4,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"More than $100,000",More than 6 times per year,5,4,$100 – $130,1,3,2,2,3,1,2,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,3,5,$160 – $200,0,3,3,3,3,4,5,2,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$130 – $160,1,3,2,3,4,4,2,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,2,$100 – $130,1,4,4,3,4,4,3,5,4,partitioned,treatment
+Male,18-24 years old,Hispanic or Latino,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$130 – $160,1,3,4,3,3,5,4,4,4,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,3,$100 – $130,0,3,4,2,4,4,4,4,4,dontknow,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,3,$130 – $160,1,3,3,3,3,4,4,4,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,4,3,$100 – $130,1,4,4,2,3,4,5,3,4,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$130 – $160,0,2,4,3,3,3,5,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,3,$100 – $130,0,4,4,3,5,3,3,3,4,total,control
+Male,25-34 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,5,More than $200,0,2,3,4,3,3,3,2,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,4,$100 – $130,1,3,3,3,3,1,2,4,3,partitioned,control
+Female,18-24 years old,Black or African American,Full-time student,Prefer not to say,4–6 times per year,4,2,$130 – $160,1,4,3,3,3,2,3,3,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,Less than $100,1,1,2,5,3,3,1,3,2,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,4,$130 – $160,1,4,5,4,3,4,4,4,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,2,3,Less than $100,0,2,2,4,2,1,1,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,2,$130 – $160,1,4,3,1,4,3,3,4,4,total,control
+Male,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,5,$100 – $130,0,3,4,4,2,3,4,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",2–3 times per year,2,4,$100 – $130,1,4,2,1,4,3,2,3,3,dontknow,control
+Female,25-34 years old,Other,Full-time student,Prefer not to say,2–3 times per year,5,5,$130 – $160,1,3,3,3,4,3,4,3,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",2–3 times per year,5,4,$160 – $200,0,3,4,4,4,3,4,3,2,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,2,$160 – $200,1,4,4,3,4,3,4,4,4,dontknow,treatment
+Male,18-24 years old,Asian,Full-time student,"$50,000 – $100,000",More than 6 times per year,4,3,$130 – $160,0,3,4,5,3,2,3,3,4,partitioned,control
+Female,25-34 years old,Black or African American,Full-time student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,1,2,1,4,2,1,5,2,2,partitioned,control
+Female,45-54 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,$100 – $130,1,4,3,2,4,4,2,3,3,dontknow,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$130 – $160,1,4,4,3,3,1,5,4,4,partitioned,control
+Female,45-54 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,4,$100 – $130,1,4,5,4,4,4,4,4,4,partitioned,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,Once a year or less,4,4,$100 – $130,1,4,3,2,4,3,3,4,3,total,control
+Female,18-24 years old,White or Caucasian,Full-time student,"Less than $25,000",4–6 times per year,5,5,$100 – $130,0,2,2,3,1,3,2,2,1,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,2,1,3,4,2,4,1,2,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$130 – $160,0,3,4,3,2,3,4,3,4,total,treatment
+Male,35-44 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,2,Less than $100,1,4,5,3,5,4,5,5,4,total,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",4–6 times per year,5,2,$160 – $200,1,3,4,3,4,1,3,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,3,5,$100 – $130,0,2,3,4,3,3,2,2,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,4–6 times per year,3,2,$100 – $130,1,3,2,3,2,5,4,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,1,3,3,3,2,3,4,4,4,total,control
+Female,25-34 years old,White or Caucasian,Full-time student,"More than $100,000",More than 6 times per year,3,4,$160 – $200,1,4,5,3,5,5,4,4,4,partitioned,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,Less than $100,1,2,4,3,3,3,4,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,5,3,$160 – $200,0,1,3,4,3,3,3,3,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,5,2,$100 – $130,1,3,4,3,1,3,2,3,3,total,control
+Male,18-24 years old,Asian,Full-time student,"$25,000 – $50,000",Once a year or less,4,3,$100 – $130,1,3,4,2,4,3,3,4,4,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,4,3,$100 – $130,0,3,4,3,3,3,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"More than $100,000",Once a year or less,4,2,$160 – $200,1,3,4,3,3,3,5,3,4,total,treatment
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,2,2,$160 – $200,1,3,4,4,3,3,2,3,4,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,3,$130 – $160,1,2,2,3,3,3,2,3,4,total,control
+Male,18-24 years old,Asian,Not a student,"Less than $25,000",Once a year or less,3,2,$100 – $130,1,4,4,3,4,4,3,4,3,dontknow,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,4,More than $200,1,4,4,4,3,3,4,3,3,partitioned,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,4,$100 – $130,0,3,3,4,2,4,5,3,3,total,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,5,$130 – $160,0,3,5,3,3,3,2,4,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,Prefer not to say,2–3 times per year,3,4,$130 – $160,0,2,1,3,2,3,3,1,3,total,control
+Female,25-34 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,5,More than $200,1,3,5,3,4,3,3,3,3,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,3,More than $200,0,3,3,4,3,3,3,3,3,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,5,$100 – $130,0,2,4,4,2,3,4,1,2,dontknow,control
+Female,35-44 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,3,4,$100 – $130,1,4,4,3,3,2,3,2,4,partitioned,treatment
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,4,4,$130 – $160,1,4,4,4,4,2,2,3,4,total,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,3,5,$100 – $130,1,3,4,2,4,3,3,4,4,dontknow,treatment
+Female,18-24 years old,Black or African American,Full-time student,"Less than $25,000",4–6 times per year,5,4,Less than $100,0,2,3,4,3,2,3,3,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,3,2,$160 – $200,1,4,5,4,3,3,3,3,4,total,treatment
+Female,25-34 years old,Asian,Full-time student,Prefer not to say,More than 6 times per year,4,5,$160 – $200,0,2,3,3,2,2,3,2,1,partitioned,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",2–3 times per year,5,5,$100 – $130,0,2,2,3,3,3,3,3,3,partitioned,treatment
+Male,25-34 years old,Asian,Full-time student,"$25,000 – $50,000",4–6 times per year,4,3,$130 – $160,0,1,2,4,2,2,3,3,3,dontknow,control
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",More than 6 times per year,4,4,$160 – $200,1,3,3,3,3,2,3,2,2,partitioned,control
+Male,18-24 years old,Asian,Full-time student,"Less than $25,000",4–6 times per year,4,3,$160 – $200,0,2,1,5,3,2,2,1,2,partitioned,treatment
+Female,18-24 years old,Asian,Full-time student,"Less than $25,000",Once a year or less,5,2,$160 – $200,0,3,4,5,3,1,2,5,3,total,treatment
